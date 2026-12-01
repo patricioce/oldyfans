@@ -1,0 +1,105 @@
+{
+ "A YOU problem": {
+  "titulo": "A YOU Problem T-Shirt",
+  "colores": [
+   "Black",
+   "Charcoal",
+   "Dark Chocolate",
+   "Ice Grey",
+   "Maroon",
+   "Military Green",
+   "Navy",
+   "Sport Grey",
+   "White"
+  ],
+  "general": "negra.png",
+  "por_color": {
+   "Black": "blanca.png",
+   "Navy": "amarilla.png",
+   "Dark Chocolate": "amarilla.png",
+   "Maroon": "amarilla.png",
+   "Ice Grey": "azul.png"
+  }
+ },
+ "Call Me Boomer Again": {
+  "titulo": "Call Me Boomer Again T-Shirt",
+  "colores": [
+   "Black",
+   "Charcoal",
+   "Dark Chocolate",
+   "Ice Grey",
+   "Maroon",
+   "Military Green",
+   "Navy",
+   "Purple",
+   "Sage",
+   "Sport Grey",
+   "Stone Blue",
+   "White"
+  ],
+  "general": "dorada.png",
+  "por_color": {
+   "Black": "blanca.png",
+   "Charcoal": "negra.png",
+   "Stone Blue": "blanca.png",
+   "Sage": "coral.png",
+   "White": "negra.png",
+   "Sport Grey": "negra.png",
+   "Ice Grey": "coral.png"
+  }
+ },
+ "Feral 2": {
+  "titulo": "Feral 2 T-Shirt",
+  "colores": [
+   "Black",
+   "Charcoal",
+   "Dark Chocolate",
+   "Ice Grey",
+   "Maroon",
+   "Military Green",
+   "Navy",
+   "Purple",
+   "Sage",
+   "Sport Grey",
+   "Stone Blue",
+   "White"
+  ],
+  "general": "coral.png",
+  "por_color": {
+   "Black": "crema.png",
+   "Dark Chocolate": "amarilla.png",
+   "Maroon": "celeste.png",
+   "Military Green": "amarilla.png",
+   "Charcoal": "crema.png",
+   "Sage": "amarilla.png",
+   "White": "negra.png",
+   "Sport Grey": "negra.png"
+  }
+ },
+ "Just A Number": {
+  "titulo": "Just A Number T-Shirt",
+  "colores": [
+   "Black",
+   "Charcoal",
+   "Dark Chocolate",
+   "Ice Grey",
+   "Maroon",
+   "Military Green",
+   "Navy",
+   "Purple",
+   "Sage",
+   "Sport Grey",
+   "Stone Blue",
+   "White"
+  ],
+  "general": "blanca.png",
+  "por_color": {
+   "Military Green": "negra.png",
+   "Stone Blue": "coral.png",
+   "Sage": "coral.png",
+   "White": "negra.png",
+   "Sport Grey": "negra.png",
+   "Ice Grey": "bordo.png"
+  }
+ }
+}
