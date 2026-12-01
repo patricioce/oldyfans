@@ -1,0 +1,76 @@
+{
+ "Well Sheeyit": {
+  "titulo": "Well Sheeyit T-Shirt",
+  "colores": [
+   "Black",
+   "Charcoal",
+   "Dark Chocolate",
+   "Ice Grey",
+   "Military Green",
+   "Navy",
+   "Sport Grey",
+   "White"
+  ],
+  "general": "negra.png",
+  "por_color": {
+   "Black": "blanca.png",
+   "Navy": "blanca.png",
+   "Dark Chocolate": "blanca.png"
+  }
+ },
+ "Recreational Use": {
+  "titulo": "Recreational Use T-Shirt",
+  "colores": [
+   "Black",
+   "Charcoal",
+   "Dark Chocolate",
+   "Ice Grey",
+   "Maroon",
+   "Military Green",
+   "Navy",
+   "Purple",
+   "Sage",
+   "Sport Grey",
+   "Stone Blue",
+   "White"
+  ],
+  "general": "negra.png",
+  "por_color": {
+   "Black": "blanca.png",
+   "Purple": "blanca.png",
+   "Navy": "crema.png",
+   "Dark Chocolate": "crema.png",
+   "Maroon": "crema.png",
+   "Stone Blue": "crema.png",
+   "Sage": "crema.png"
+  }
+ },
+ "Out Of Office": {
+  "titulo": "Out Of Office T-Shirt",
+  "colores": [
+   "Black",
+   "Charcoal",
+   "Dark Chocolate",
+   "Ice Grey",
+   "Maroon",
+   "Military Green",
+   "Navy",
+   "Purple",
+   "Sage",
+   "Sport Grey",
+   "Stone Blue",
+   "White"
+  ],
+  "general": "coral.png",
+  "por_color": {
+   "Black": "blanca.png",
+   "Charcoal": "blanca.png",
+   "Navy": "rosa.png",
+   "Dark Chocolate": "violeta.png",
+   "Maroon": "azul.png",
+   "Military Green": "negra.png",
+   "White": "negra.png",
+   "Sport Grey": "negra.png"
+  }
+ }
+}

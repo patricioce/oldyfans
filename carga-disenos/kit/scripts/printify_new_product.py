@@ -8,6 +8,7 @@ Uso:
   python3 printify_new_product.py ... --create --publish --mockups carpeta/       # publica OCULTO con mockups propios (ver shopify_mockups.py)
   python3 printify_new_product.py ... --colors "White,Sport Grey,Ice Grey"               # elegir colores (mismos talles que el modelo)
   python3 printify_new_product.py --image oscura.png --image-light clara.png ...          # dos tintas: clara en Black y Navy, oscura en el resto
+  python3 printify_new_product.py --image general.png --image-for "Navy=rosa.png" --image-for "Maroon=azul.png" ...  # varias tintas: un area por color
   python3 printify_new_product.py --fix-areas <printify_id> [--apply]                   # reordena las areas de un producto ya creado
 
 Dos tintas: con --image-light cada color de --light-colors (por defecto "Black,Navy") tiene su propia area
@@ -199,6 +200,8 @@ def main():
     ap.add_argument("--title")
     ap.add_argument("--image-light", default=None, help="version clara del diseno, para los colores de --light-colors")
     ap.add_argument("--light-colors", default="Black,Navy", help="colores que llevan --image-light (por defecto Black,Navy)")
+    ap.add_argument("--image-for", action="append", default=[], metavar="COLOR=archivo.png",
+                    help="diseno propio para un color (repetible); cada color va en su propia area, como Black/Navy con --image-light")
     ap.add_argument("--description", default=None)
     ap.add_argument("--tags", default=None, help="tags separados por coma; por defecto los del modelo")
     ap.add_argument("--colors", default=None, help="colores separados por coma (ej. \"White,Sport Grey\"); por defecto los del modelo")
@@ -252,16 +255,26 @@ def main():
     print("Colores:", ", ".join(sorted({color_of[v] for v in enabled})))
     print(f"Ubicacion frente: x={x:.3f} y={y:.3f} scale={scale:.3f} angle={angle}")
 
-    # colores claros que el producto realmente tiene habilitados
-    light_cols = sorted({color_of[v] for v in enabled if a.image_light and color_of[v].lower() in light})
-    if a.image_light and not light_cols:
+    # colores con diseno propio: los claros (--image-light) y los de --image-for, cada uno en su area
+    habil = {color_of[v] for v in enabled}
+    especificos = {c: a.image_light for c in habil if a.image_light and c.lower() in light}
+    if a.image_light and not especificos:
         sys.exit(f"Ninguno de los colores elegidos esta en --light-colors ({a.light_colors}).")
+    for item in a.image_for:
+        c, _, path = item.partition("=")
+        col = next((h for h in habil if h.lower() == c.strip().lower()), None)
+        if not col or not path:
+            sys.exit(f"--image-for {item}: el color no esta entre los habilitados ({', '.join(sorted(habil))})")
+        if not os.path.isfile(path):
+            sys.exit(f"--image-for {item}: no existe el archivo")
+        especificos[col] = path
+    light_cols = sorted(especificos)
     todas = [v["id"] for v in cat]
     groups = [(a.image, [v for v in todas if color_of[v] not in light_cols], None)]
     # un area por cada color claro, con todos sus talles: asi el editor de Printify lo muestra como
     # "specific design for Black" / "for Navy" (con Black y Navy juntos en una area no lo reconoce)
     for c in light_cols:
-        groups.append((a.image_light, [v for v in todas if color_of[v] == c], c))
+        groups.append((especificos[c], [v for v in todas if color_of[v] == c], c))
     en = set(enabled)
     for img, vids, _ in groups:
         cols = sorted({color_of[i] for i in vids if i in en})
