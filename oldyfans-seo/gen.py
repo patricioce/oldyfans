@@ -5,6 +5,7 @@ notes={int(l.split('|',1)[0]):l.split('|',1)[1].strip() for l in open('sheets/no
 kws={}
 for l in open('sheets/kw.txt'):
     i,k,a=l.rstrip('\n').split('|'); kws[int(i)]=(k,a)
+OVR={int(l.split('|',1)[0]):l.rstrip('\n').split('|',1)[1] for l in open('sheets/vis_override.txt') if l.strip()}
 TITLE_FIX={'a-tomorrow-problem-t-shirt':'A Tomorrow Problem'}
 FLAGS={
  'wll-seasoned-t-shirt':'DUPLICADO de well-seasoned-t-shirt (mismo diseño). Recomiendo archivar este y redirigir.',
@@ -36,7 +37,7 @@ P2=[
  'It is {a} {kw} for {angle}, and an easy gift for birthdays and holidays.',
  'This {kw} was made for {angle}.',
  '{A} {kw} for {angle}, from OldyFans: graphic tees for the generation that turned out fine. Mostly.',
- 'Looking for {a} {kw}? This one is for {angle}.',
+ 'Made for {angle}, this {kw} is an easy pick for a birthday or a regular Tuesday.',
 ]
 rows=[];alts=[]
 for i,h in enumerate(order):
@@ -49,17 +50,18 @@ for i,h in enumerate(order):
         vis=''
     subj=('' if re.match(r'(?i)^(a|an|the)\s',name) else 'The ')+name+' T-Shirt'
     qq=q if re.search(r'[.!?…]$',q) else q+'.'
-    if q and vis:
-        p1=f'{subj} pairs {art(vis)} {vis} with the line “{qq}”'
+    vp=(OVR[i] if i in OVR else (f'{art(vis)} {vis}' if vis else ''))
+    if q and vp:
+        p1=f'{subj} pairs {vp} with the line “{qq}”'
     elif q:
         p1=f'{subj} reads “{qq}”'
     else:
-        p1=f'{subj} features {art(vis)} {vis}.'
+        p1=f'{subj} features {vp}.'
     t=P2[i%4]; a=art(kw)
     p2=t.format(a=a,A=a.capitalize(),kw=kw,angle=angle)
     p3='Every shirt is printed to order in the USA on a soft, lightweight Gildan Softstyle 64000 tee.'
-    body=f'<p>{html.escape(p1,quote=False)} {html.escape(p2,quote=False)}</p>\n<p>{p3}</p>\n{SPECS}'
-    text=f'{p1} {p2}\n{p3}'
+    body=f'<p>{html.escape(p1,quote=False)} {html.escape(p2,quote=False)}</p>'
+    text=f'{p1} {p2}'
     # meta
     qs=q if q and len(q)<=70 else ''
     cands=[]

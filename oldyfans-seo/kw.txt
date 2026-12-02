@@ -154,9 +154,9 @@
 153|classic car t-shirt|car lovers who are aging well
 154|funny 90s music t-shirt|people who hit snooze one more time
 155|funny hoarder t-shirt|collectors of cool vintage stuff
-156|raised on hose water t-shirt|Gen Xers who drank from the garden hose
-157|raised on hose water t-shirt|kids who grew up drinking from the hose
-158|raised on hose water t-shirt|Gen X women who grew up free-range
+156|Gen X nostalgia t-shirt|Gen Xers who drank from the garden hose
+157|funny Gen X t-shirt|kids who grew up drinking from the hose
+158|Gen X women's t-shirt|women who grew up free-range in the '70s and '80s
 159|funny menopause t-shirt|women going through hot flashes
 160|funny husband t-shirt|proud husbands
 161|sarcastic t-shirt|people who say no with style
@@ -220,7 +220,7 @@
 219|retro glitch t-shirt|people who are offline and unreachable
 220|funny aging t-shirt|people who are past their warranty period
 221|funny beer t-shirt|people who wear many hats at home and work
-222|Spanish t-shirt|people who want more love in the world
+222|Spanish phrase t-shirt|people who want more love in the world
 223|funny meds t-shirt|grown-ups on a daily pill schedule
 224|funny work t-shirt|people who do the bare minimum
 225|retro playground t-shirt|kids who slid down hot metal slides
@@ -289,8 +289,8 @@
 288|retro TV t-shirt|Gen Xers who were raised by television
 289|funny Gen X t-shirt|Gen Xers who raised themselves
 290|wolf t-shirt|wild souls and wolf lovers
-291|raised on hose water t-shirt|free-range Gen X kids
-292|PB&J t-shirt|kids who grew up on peanut butter and jelly
+291|Gen X childhood t-shirt|free-range Gen X kids
+292|retro childhood t-shirt|kids who grew up on peanut butter and jelly
 293|funny introvert t-shirt|socially awkward people
 294|vinyl record t-shirt|vinyl collectors and sunset lovers
 295|funny birthday t-shirt|people celebrating another year alive
