@@ -1,0 +1,418 @@
+0|funny Gen X t-shirt|latchkey kids who remember the 10 p.m. TV warning
+1|50th birthday t-shirt|anyone turning 50 who aged well
+2|funny aging t-shirt|anyone whose body clearly came with a short warranty
+3|retro game show t-shirt|fans of classic TV game shows
+4|8-bit retro gaming t-shirt|old-school gamers and arcade kids
+5|retro music t-shirt|music lovers who grew up on stereos and 8-bit sound
+6|retro 80s t-shirt|kids of the '80s who survived summers with one desk fan
+7|retro 80s t-shirt|anyone who grew up in front of a box fan in the '80s
+8|80s survivor t-shirt|Gen Xers who made it through the 1980s
+9|80s survivor t-shirt|anyone who rode in the back of a wood-panel station wagon
+10|867-5309 t-shirt|fans of '80s rock and anyone who called Jenny
+11|funny procrastination t-shirt|professional procrastinators
+12|sarcastic t-shirt|people who know when to keep quiet
+13|sarcastic t-shirt|anyone who is done solving other people's problems
+14|funny adulting t-shirt|tired grown-ups everywhere
+15|funny adulting t-shirt|Gen X latchkey kids who grew up fast
+16|funny birthday t-shirt|anyone celebrating a milestone birthday
+17|funny aging t-shirt|anyone who would give getting older one star
+18|funny AI t-shirt|Gen Xers who figured things out without the internet
+19|funny introvert t-shirt|introverts and aviation fans
+20|funny sarcastic t-shirt|people who show up just to have an alibi
+21|funny adulting t-shirt|anyone who is an adult on paper only
+22|sarcastic t-shirt|people who are proudly imperfect
+23|retro analog t-shirt|fans of vinyl, cassettes and life before smartphones
+24|funny introvert t-shirt|introverts who hate phone calls
+25|funny sarcastic t-shirt|anyone who prefers apologies in cash
+26|funny sarcastic t-shirt|friends who ask the important questions
+27|funny husband t-shirt|husbands who know their role
+28|retro 90s t-shirt|fans of '90s movie quotes
+29|funny husband t-shirt|husbands who know who is really in charge
+30|funny introvert t-shirt|introverts who have hit their social limit
+31|funny coffee t-shirt|tired coffee lovers and night owls
+32|funny history t-shirt|people who collect bad decisions
+33|funny t-shirt|people who never say no to a bad idea
+34|funny bald dad t-shirt|bald dads who blame the kids
+35|retro VHS t-shirt|anyone who returned tapes to the video store
+36|motivational funny t-shirt|people who live life on their own terms
+37|funny alien t-shirt|anyone ready to leave this planet
+38|funny birthday t-shirt|anyone who is not old, just legendary
+39|funny dad t-shirt|dads who fix everything
+40|funny pandemic t-shirt|anyone who survived the lockdown years
+41|funny lazy t-shirt|nap lovers and recliner champions
+42|retro Big Wheel t-shirt|kids of the '70s and '80s who rode a Big Wheel
+43|funny Bigfoot t-shirt|Bigfoot believers and outdoor lovers
+44|retro 80s Bigfoot t-shirt|Bigfoot fans who love '80s neon style
+45|funny black sheep t-shirt|the black sheep of every family
+46|funny flirty t-shirt|anyone with a quirky sense of humor
+47|funny vaping t-shirt|fans of retro robots and offbeat humor
+48|retro 80s slang t-shirt|anyone who still says "bogus"
+49|retro 90s t-shirt|'90s arcade and basketball fans
+50|funny farm t-shirt|anyone who always leaves the door open
+51|funny dad t-shirt|dads who hoard vintage treasures
+52|funny cooking t-shirt|home cooks and risk takers
+53|sarcastic t-shirt|people who can smell nonsense a mile away
+54|funny Gen X t-shirt|Gen Xers who grew up without safety warnings
+55|funny introvert t-shirt|introverts who screen every call
+56|funny Gen X t-shirt|Gen Xers tired of being called Boomers
+57|funny flirty t-shirt|troublemakers with a sense of humor
+58|retro 70s slang t-shirt|anyone who still asks "can you dig it?"
+59|funny Gen X t-shirt|Gen Xers who remember stranger-danger warnings
+60|funny retirement t-shirt|retired couples and beach lovers
+61|retro cassette tape t-shirt|anyone who made mixtapes
+62|funny chicken t-shirt|fans of the classic chicken game
+63|funny doctor t-shirt|people who choose fun over worry
+64|funny office t-shirt|anyone tired of corporate jargon
+65|funny office t-shirt|people stuck in endless meetings
+66|classic car t-shirt|classic car lovers who are limited editions themselves
+67|retro 70s rock t-shirt|classic rock fans
+68|funny programmer t-shirt|old-school coders and DOS veterans
+69|sarcastic t-shirt|people who win arguments by confusion
+70|funny 80s music t-shirt|music fans who saw the best bands live
+71|retro concert t-shirt|people who saw all the cool bands
+72|cool dad t-shirt|dads who are still cool
+73|retro t-shirt|anyone who needs to calm down
+74|sarcastic t-shirt|people out of patience and crayons
+75|funny lazy t-shirt|anyone having an off day
+76|retro 90s slang t-shirt|kids of the '90s
+77|vinyl record t-shirt|vinyl collectors and music lovers
+78|cassette tape t-shirt|music lovers who grew up on tapes
+79|gamer t-shirt|video game lovers of every age
+80|funny Monday t-shirt|bikers who hate Mondays
+81|Gen X definition t-shirt|proud members of Generation X
+82|retro t-shirt|anyone with good taste
+83|rotary phone t-shirt|anyone who remembers the family phone on the wall
+84|rotary phone dial t-shirt|people who dialed numbers by hand
+85|funny parenting t-shirt|moms who know better
+86|funny pop art t-shirt|anyone who loves a little gossip
+87|gray hair t-shirt|men and women who wear their gray with pride
+88|vintage pool t-shirt|kids who jumped off the high dive
+89|retro t-shirt|people who do not want to be handled
+90|dodgeball t-shirt|Gen Xers who survived gym class
+91|funny robot t-shirt|anyone whose brain just stopped working
+92|funny introvert t-shirt|people who would rather text than talk
+93|Gen X t-shirt|Gen Xers born 1965-1980
+94|funny sleep t-shirt|nap lovers and dreamers
+95|retro sci-fi t-shirt|calm people in chaotic times
+96|sarcastic t-shirt|people who deliver bad news anyway
+97|roller skating t-shirt|roller skaters and '80s rock fans
+98|funny t-shirt|people who are bad with names
+99|funny husband t-shirt|husbands who dream about monster trucks
+100|funny driving t-shirt|people who take their time
+101|sarcastic t-shirt|people with one nerve left
+102|funny 8-bit t-shirt|people whose plans never quite line up
+103|retro 70s t-shirt|people with explosive energy
+104|funny ear hair t-shirt|men who are getting older
+105|empty nester t-shirt|parents whose kids just moved out
+106|funny t-shirt|people with something to hide
+107|funny introvert t-shirt|introverts and people haters
+108|funny introvert t-shirt|introverts who need a break from people
+109|funny workout t-shirt|people still planning to start exercising
+110|sarcastic t-shirt|professional eye-rollers
+111|funny retro music t-shirt|fans of cassettes, CDs and movie quotes
+112|retro t-shirt|wild souls who refuse to be tamed
+113|funny t-shirt|wild souls who were raised outside
+114|sarcastic t-shirt|people who always say no
+115|retro 80s word search t-shirt|anyone who grew up in the '80s
+116|funny flirty t-shirt|people with a dirty mind
+117|funny 50th birthday t-shirt|men turning 50 and motorcycle lovers
+118|funny dad t-shirt|handy dads and grandpas
+119|funny handyman t-shirt|people who fix things
+120|funny conspiracy t-shirt|people who question everything
+121|retro radio t-shirt|Gen Xers who grew up on FM radio
+122|sarcastic t-shirt|people who should not be taken seriously
+123|funny for sale t-shirt|anyone open to offers
+124|funny retirement t-shirt|people who are tired of long-term plans
+125|funny aging t-shirt|people who were once in the running
+126|retro childhood t-shirt|kids who rode bikes until the streetlights came on
+127|sarcastic t-shirt|people with realistic expectations
+128|gamer t-shirt|gamers who grew up on pixels
+129|funny gamer t-shirt|retro gamers and arcade fans
+130|funny programmer t-shirt|developers and IT people
+131|funny Gen X romance t-shirt|Gen X couples who make it work
+132|Gen X t-shirt|Gen Xers who answer everything with "whatever"
+133|funny frog t-shirt|anyone who loves food more than exercise
+134|sarcastic t-shirt|people surrounded by gifted fools
+135|funny t-shirt|people who laugh too hard
+136|funny blood donor t-shirt|blood donors and overachievers
+137|glitch cat t-shirt|cat lovers with a glitchy side
+138|funny parenting t-shirt|moms who pass every question to Dad
+139|funny parenting t-shirt|dads who send the kids to Mom
+140|funny golf t-shirt|golfers who need a healthy outlet
+141|funny adulting t-shirt|grown-ups who miss being kids
+142|sarcastic t-shirt|people who always say no
+143|funny bald t-shirt|bald men who move fast
+144|funny bald t-shirt|bald men with a sense of humor
+145|funny bald t-shirt|bald men who tell it like it is
+146|funny motivational t-shirt|people who need a reality check
+147|analog t-shirt|people who love life offline
+148|funny Gen X t-shirt|Gen Xers who barely remember their childhood
+149|8-bit heart t-shirt|retro gamers in love
+150|funny hedgehog t-shirt|moms who brush the kids' hair
+151|retro 70s sun t-shirt|classic rock and sunshine lovers
+152|funny introvert t-shirt|introverts who do not want to be contacted
+153|classic car t-shirt|car lovers who are aging well
+154|funny 90s music t-shirt|people who hit snooze one more time
+155|funny hoarder t-shirt|collectors of cool vintage stuff
+156|raised on hose water t-shirt|Gen Xers who drank from the garden hose
+157|raised on hose water t-shirt|kids who grew up drinking from the hose
+158|raised on hose water t-shirt|Gen X women who grew up free-range
+159|funny menopause t-shirt|women going through hot flashes
+160|funny husband t-shirt|proud husbands
+161|sarcastic t-shirt|people who say no with style
+162|funny dad joke t-shirt|dads who love bad puns
+163|funny philosophical t-shirt|people who ask deep questions
+164|funny coffee t-shirt|people who are not morning people
+165|Gen X t-shirt|Gen Xers who can write cursive and read a map
+166|sarcastic t-shirt|people who are always right
+167|funny t-shirt|people who simply do not care
+168|funny fart t-shirt|people who love toilet humor
+169|funny t-shirt|people who once had potential
+170|funny t-shirt|people faking it until they make it
+171|funny work t-shirt|employees who just work here
+172|funny hippo t-shirt|people with a list of enemies
+173|rebel t-shirt|people who refuse to comply
+174|sarcastic t-shirt|bilingual people fluent in sarcasm
+175|funny t-shirt|people who stopped caring
+176|funny 80s music t-shirt|classic rock fans
+177|funny t-shirt|people who are completely over it
+178|sailing t-shirt|sailors and boat owners
+179|vinyl record t-shirt|DJs and record collectors
+180|pilot t-shirt|pilots and aviation lovers
+181|garage t-shirt|muscle car lovers
+182|garage t-shirt|classic truck lovers
+183|garage t-shirt|motorcycle lovers
+184|garage t-shirt|dads who live in the garage
+185|funny sarcastic t-shirt|people who are definitely not fine
+186|funny t-shirt|people who keep score
+187|funny t-shirt|people who are always lost
+188|gamer t-shirt|gamers in denial
+189|dog lover t-shirt|dog owners who prefer their dog
+190|funny t-shirt|loyal friends with an early bedtime
+191|funny cooking t-shirt|home cooks and BBQ masters
+192|funny Christian t-shirt|people of faith with a sense of humor
+193|hiking t-shirt|women who love hiking and the outdoors
+194|retro arcade t-shirt|arcade kids from the '80s
+195|funny parenting t-shirt|parents winging it
+196|retro arcade t-shirt|space shooter arcade fans
+197|funny teddy bear t-shirt|people who have accepted reality
+198|funny IT support t-shirt|the family tech person
+199|funny t-shirt|people with persuasive powers
+200|funny birthday t-shirt|people who refuse to count birthdays
+201|retro truck t-shirt|vintage truck lovers and dog owners
+202|retro truck t-shirt|classic truck lovers
+203|funny 70s music t-shirt|kung fu movie and disco fans
+204|latchkey kid t-shirt|Gen X latchkey kids who rode banana-seat bikes
+205|latchkey kid t-shirt|Gen Xers who let themselves in after school
+206|lawn darts t-shirt|kids who survived dangerous '70s toys
+207|funny physical therapy t-shirt|people with sore knees who love '80s aerobics
+208|Gen X gamer t-shirt|Gen X gamers who never stop leveling up
+209|gamer t-shirt|gamers who play to relax
+210|vinyl record t-shirt|music lovers who unwind with records
+211|sarcastic t-shirt|people who skip the annoying ones
+212|funny dad t-shirt|proud dads of awesome daughters
+213|retro 80s t-shirt|one-of-a-kind people born in the '80s era
+214|funny Abraham Lincoln t-shirt|music lovers and Lincoln fans
+215|Abraham Lincoln t-shirt|history buffs who like art with an edge
+216|motivational t-shirt|people who need to relax and enjoy life
+217|funny bald t-shirt|bald men who love bald eagles
+218|funny t-shirt|people who need a few minutes
+219|retro glitch t-shirt|people who are offline and unreachable
+220|funny aging t-shirt|people who are past their warranty period
+221|funny beer t-shirt|people who wear many hats at home and work
+222|Spanish t-shirt|people who want more love in the world
+223|funny meds t-shirt|grown-ups on a daily pill schedule
+224|funny work t-shirt|people who do the bare minimum
+225|retro playground t-shirt|kids who slid down hot metal slides
+226|funny menopause t-shirt|women in menopause with a sense of humor
+227|retro playground t-shirt|kids who survived the merry-go-round
+228|retro playground t-shirt|Gen Xers who survived metal playgrounds
+229|funny midlife crisis t-shirt|people turning 40 or 50
+230|retro BMX t-shirt|kids who rode BMX bikes in the '80s
+231|funny art t-shirt|art lovers who hate being stared at
+232|funny science t-shirt|science lovers who suffer fools
+233|funny aging t-shirt|Americans who are mostly original parts
+234|funny cartoon t-shirt|people who love toilet humor
+235|music t-shirt|people who live for music
+236|funny Gen X t-shirt|Gen Xers who babysat themselves
+237|funny back pain t-shirt|people with a bad back
+238|dog lover t-shirt|dog owners who know they are cool
+239|funny husband t-shirt|husbands with a know-it-all wife
+240|nap t-shirt|Gen X nap champions
+241|funny coffee t-shirt|tired night owls
+242|funny t-shirt|people who are done talking
+243|funny introvert t-shirt|people who never reply to texts
+244|sarcastic t-shirt|people who tell it straight
+245|funny workout t-shirt|people with achy joints who still try
+246|funny introvert t-shirt|people who hate being on camera
+247|funny movie quote t-shirt|people with no regrets
+248|sarcastic t-shirt|people who believe in hard work
+249|motivational t-shirt|people ready for a change
+250|rodeo t-shirt|experienced people who have seen it all
+251|funny t-shirt|people who are not responsible for anything
+252|funny cat t-shirt|introverts and cat lovers
+253|funny t-shirt|people practicing self-control
+254|billiards t-shirt|pool players and odd balls
+255|funny duck t-shirt|proud odd ducks
+256|retro 80s t-shirt|people who start the day early
+257|retro music t-shirt|classic rock fans tired of the news
+258|sarcastic t-shirt|people who say no with conviction
+259|funny dog t-shirt|old dogs who refuse to learn new tricks
+260|funny aging t-shirt|people surprised to be the same age as old people
+261|manual transmission t-shirt|drivers who still shift their own gears
+262|funny mental health t-shirt|people holding it together
+263|gray hair t-shirt|people who are proudly going gray
+264|retro 80s tech t-shirt|kids who grew up with floppy disks and VHS
+265|funny out of office t-shirt|people who need a vacation
+266|funny aging t-shirt|people over 45 with daily aches
+267|funny paranoia t-shirt|people who think everyone is talking about them
+268|funny history t-shirt|people with very little patience
+269|retro 80s t-shirt|Gen Xers stuck in 1987
+270|funny work t-shirt|employees who are only there for the paycheck
+271|funny t-shirt|people who do nothing for free
+272|funny t-shirt|people who peaked in high school
+273|sarcastic t-shirt|people who prefer silence
+274|introvert t-shirt|introverts and space lovers
+275|gamer t-shirt|TV lovers and gamers
+276|funny history t-shirt|pickle lovers and history buffs
+277|funny Gen X t-shirt|prickly Gen Xers
+278|sarcastic t-shirt|people who are better off quiet
+279|funny coffee t-shirt|sarcastic coffee lovers
+280|funny aging t-shirt|people who are gently used
+281|retro gaming t-shirt|old-school gamers
+282|retro computer t-shirt|people who grew up on early computers
+283|funny introvert t-shirt|people who protect their personal space
+284|funny t-shirt|people who are slow to respond
+285|Gen X t-shirt|professional whateverers
+286|funny work t-shirt|employees who live for vacation days
+287|rad dad t-shirt|cool dads who grew up in the '80s
+288|retro TV t-shirt|Gen Xers who were raised by television
+289|funny Gen X t-shirt|Gen Xers who raised themselves
+290|wolf t-shirt|wild souls and wolf lovers
+291|raised on hose water t-shirt|free-range Gen X kids
+292|PB&J t-shirt|kids who grew up on peanut butter and jelly
+293|funny introvert t-shirt|socially awkward people
+294|vinyl record t-shirt|vinyl collectors and sunset lovers
+295|funny birthday t-shirt|people celebrating another year alive
+296|funny t-shirt|people who are just here for fun
+297|retro playground t-shirt|Gen Xers who survived Red Rover
+298|funny t-shirt|people who have been rejected before
+299|funny t-shirt|people who are unpredictable
+300|retirement t-shirt|retirees living on a fixed income
+301|retirement t-shirt|happy retirees
+302|retirement t-shirt|people still waiting to retire
+303|funny retirement t-shirt|retirees who expected more
+304|roller skating t-shirt|roller skaters and roller disco fans
+305|salt and pepper hair t-shirt|men with salt-and-pepper hair
+306|sandwich generation t-shirt|parents caring for kids and aging parents
+307|sarcastic t-shirt|people fluent in sarcasm
+308|sarcastic t-shirt|people who show love through sarcasm
+309|sarcastic t-shirt|sarcastic huggers
+310|Bigfoot t-shirt|Bigfoot believers and campers
+311|Schrute Farms t-shirt|fans of office comedies and beet farms
+312|funny 50th birthday t-shirt|Scrabble fans turning 50
+313|funny money t-shirt|people worried about bills
+314|funny t-shirt|people who have done it before
+315|funny Gen X t-shirt|Gen Xers raised on hand-me-downs
+316|retro playground t-shirt|kids who survived the metal see-saw
+317|funny office t-shirt|office workers tired of meetings
+318|funny cowboy alien t-shirt|cowboys and UFO fans
+319|funny senior t-shirt|seniors who take the discount
+320|sarcastic t-shirt|people who are constantly unimpressed
+321|funny t-shirt|people who need to get shaken up
+322|funny aging t-shirt|people too old for nonsense
+323|funny aging t-shirt|seniors who still speak their mind
+324|funny frog t-shirt|people who need some quiet
+325|funny anxiety t-shirt|people screaming on the inside
+326|funny Pluto t-shirt|space nerds and astronomy fans
+327|bald guy t-shirt|bald husbands and dads who love bold yellow lettering
+328|funny bald men t-shirt|bald guys who never miss a hairbrush
+329|funny donkey t-shirt|proud smart alecks
+330|sarcastic t-shirt|sarcastic people who are hard to read
+331|smiley face music t-shirt|music lovers with good vibes
+332|funny Gen X t-shirt|Gen Xers who grew up around smoke
+333|funny introvert t-shirt|people who avoid meetings and meetups
+334|funny t-shirt|people who are already taken
+335|sarcastic t-shirt|people who know their therapist talks
+336|sarcastic t-shirt|people who care, just not that much
+337|funny t-shirt|people who are temporarily out of service
+338|sarcastic t-shirt|people who are done solving other people's problems
+339|vinyl record space t-shirt|music and astronomy lovers
+340|funny 90s TV t-shirt|fans of '90s sitcom quotes
+341|funny concert t-shirt|music fans with ringing ears from '90s concerts
+342|funny t-shirt|people who address the elephant in the room
+343|funny t-shirt|people who space out
+344|funny cowboy t-shirt|Southern cowboys and country fans
+345|funny Southern t-shirt|Southern folks with a sense of humor
+346|funny memory loss t-shirt|forgetful people who love a party
+347|funny t-shirt|people who look a little guilty
+348|funny cheese t-shirt|cheese lovers and '80s pop fans
+349|sarcastic t-shirt|people who give advice they never follow
+350|funny 90s slang t-shirt|people who are done listening
+351|funny indecisive t-shirt|people who cannot make up their mind
+352|funny 50th birthday t-shirt|people turning 50 who are still kids at heart
+353|Gen X t-shirt|the forgotten generation of record lovers
+354|retro BMX t-shirt|kids who rode bikes with their crew
+355|funny dinosaur t-shirt|people living in the good old days
+356|funny pessimist t-shirt|pessimists and realists
+357|funny t-shirt|people who ask the right questions
+358|Gen X t-shirt|the unfiltered generation
+359|classic car t-shirt|muscle car drivers
+360|funny beer t-shirt|beer drinkers who skip therapy
+361|funny dad t-shirt|dads who guard the thermostat
+362|funny 80s music t-shirt|fans of '80s rock lyrics
+363|funny banana t-shirt|people who are the top banana
+364|tough cookie t-shirt|tough people with a soft side
+365|donut lover t-shirt|donut lovers who are tired of opinions
+366|trouble t-shirt|troublemakers of every age
+367|troublemaker t-shirt|lifelong troublemakers
+368|funny conspiracy t-shirt|moon landing skeptics and conspiracy fans
+369|Italian phrase t-shirt|people who know that everything passes
+370|retro gaming t-shirt|kids who hooked up consoles to the TV with a switch box
+371|sarcastic t-shirt|people tired of unwanted opinions
+372|underdog t-shirt|underdogs who keep fighting
+373|funny aging t-shirt|people who feel something is off
+374|funny joint pain t-shirt|people with achy joints
+375|funny Gen X t-shirt|Gen Xers who grew up unsupervised and survived
+376|funny Gen X t-shirt|kids who were left unsupervised
+377|funny t-shirt|people dragged into things
+378|funny t-shirt|people who make their own rules
+379|funny t-shirt|people who use their brain
+380|funny aging t-shirt|people who keep their brain active
+381|sarcastic goat t-shirt|unimpressed people
+382|funny t-shirt|people with a bold sense of humor
+383|sunset t-shirt|beach and sunset lovers
+384|funny t-shirt|confused people everywhere
+385|funny aging t-shirt|people who walk off every injury
+386|funny biohazard t-shirt|people who are a hazard
+387|funny t-shirt|people who value their privacy
+388|funny aging t-shirt|people past their prime
+389|funny George Washington t-shirt|music lovers and American history fans
+390|Gen X t-shirt|Gen Xers who never hit subscribe
+391|Gen X t-shirt|Gen Xers who raised themselves
+392|funny t-shirt|people who are someone's weird neighbor
+393|funny t-shirt|people who did a great job
+394|funny aging t-shirt|people who are well seasoned
+395|funny Southern t-shirt|Southern folks with a sense of humor
+396|funny t-shirt|people who embrace the chaos
+397|retro 80s t-shirt|people who keep '80s secrets
+398|Gen X definition t-shirt|Gen Xers who answer everything with "whatever"
+399|Gen X t-shirt|Gen Xers who answer everything with "whatever"
+400|Gen X t-shirt|professional whateverers
+401|funny t-shirt|people who feel neither over- nor underwhelmed
+402|military alphabet t-shirt|people who say WTF in code
+403|funny chicken t-shirt|couples with a naughty sense of humor
+404|funny bald t-shirt|bald men with confidence
+405|funny pool t-shirt|families who love summer at the pool
+406|funny husband t-shirt|husbands with a sense of humor
+407|funny aging t-shirt|people who are well seasoned
+408|funny bald t-shirt|bald men who wake up bald every day
+409|funny bald t-shirt|bald men with a sense of humor
+410|funny 90s TV t-shirt|fans of '90s sitcom quotes
+411|sarcastic t-shirt|people who say "yeah, no"
+412|funny work from home t-shirt|remote workers on endless video calls
+413|funny dad t-shirt|dads who yell at kids blocking the TV
+414|sarcastic t-shirt|people who keep it real
+415|sarcastic t-shirt|people tired of drama
+416|funny tequila t-shirt|people pleasers and tequila lovers
+417|sarcastic t-shirt|people who are surrounded by jerks

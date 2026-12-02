@@ -1,0 +1,418 @@
+0|"It's 10 p.m. Do you know where your children are?" retro serif text
+1|"It took me 50 years to look this good" round badge/stamp
+2|"6 Hours Warranty" red rubber stamp
+3|"Still thinking about the $64,000 Question" distressed text
+4|8-bit pixel art bat
+5|VU meter illustration "8-Bit Music"
+6|hand-drawn "80s" with vintage desk fan
+7|"80s" with vintage fan and retro rainbow stripes
+8|"80s Survivor" with retro sunset stripes
+9|"80s Survivor" wood-panel station wagon in the woods illustration
+10|"867-5309" retro phone number typography
+11|"Sounds like a tomorrow problem" bold text
+12|"A wise man once said nothing." distressed text
+13|"Sounds like a YOU problem" retro yellow typography
+14|"Adulthood - If you're not tired, you're not doing it right" tired zebra illustration
+15|"Adulting since third grade"
+16|"Aged Well" distressed bold text
+17|"Aging ★☆☆☆☆ Total nightmare, would not recommend" one-star review
+18|"A.I. Killed Figureoutability" badge
+19|"Airplane Mode" with vintage plane
+20|"I'm just here to establish an alibi"
+21|"Allegedly I'm an adult"
+22|"Am I perfect? No. Am I trying to do better? Also no."
+23|"Analog" retro rainbow script
+24|"Call me antisocial but don't call me" retro rotary phone illustration
+25|"Apologies in cash only" vintage cash register badge
+26|"Bro... are you okay?" nervous worm on a pencil cartoon
+27|"Arm Candy" distressed text
+28|"As If!" retro pin-up girls spelling the letters
+29|"Let me ask my wife"
+30|"Not antisocial, just at capacity"
+31|"Awake but at what cost?" tired raccoon with coffee
+32|"One more bad decision and I'll have the whole set" Henry VIII illustration
+33|"It's a bad idea but it could be fun."
+34|"Balding is genetic - it comes with children" retro doctor illustration
+35|"Be kind, rewind... or don't. Whatever." cassette tape sunset badge
+36|"Be you. The world will adjust"
+37|"Beam me up - this place sucks" grumpy beaver UFO abduction
+38|"I'm not getting older, I'm becoming a legend"
+39|"Better call Dad!" script
+40|"Beware the Rona" radio tower badge
+41|"Life's big decisions" hammock, recliner, bed icons
+42|Big Wheel tricycle line art with sun and trees
+43|"World Champion Bigfoot Hide and Seek" vintage poster
+44|"Still out there - Bigfoot" synthwave 80s neon
+45|"Black sheep. Always was." sketch illustration
+46|"Blink if you want me"
+47|"Vaping is like blowing robots" retro robot
+48|"Bogus" repeated retro rainbow text
+49|"Boom Shakalaka" retro text
+50|"Born in a barn" barn and tractor sketch
+51|"Bounty Hunter" dad hoarding vintage stuff in closet illustration
+52|"Break some eggs"
+53|"Certified BS Detector"
+54|"But did you die?" ransom-note lettering
+55|"Call me antisocial, but don't call me." text
+56|"Call me Boomer again" retro groovy text
+57|"You look like trouble. Call me"
+58|"Can you dig it?" maze lettering
+59|"Candy, then van. In my 50s. Be real."
+60|"Care way, way less" retired couple on beach chairs
+61|retro cassette tape halftone graphic
+62|"Chicken Game - Don't look at the chicken. Game over" cartoon chicken
+63|"Everything will kill you so choose something fun" vintage doctor smoking
+64|"Let's not circle back, shall we?" typewriter text
+65|"Circle back at your own risk"
+66|"Classic Limited Edition" vintage car script
+67|"Clowns to the left, Jokers to the right" road signs
+68|"C:> RUN SARCASM.EXE [LOADING... 1984]" DOS screen
+69|"If you can't convince them, confuse them"
+70|"I may be old but I got to see all the cool bands" zebra in band tee
+71|"I got to see all the cool bands" retro typography
+72|"Cool Dads Club" distressed script
+73|"Cool your jets" retro script
+74|"I don't have the time or the crayons to explain it to you."
+75|"I don't feel like crushing it today"
+76|"Da bomb" script
+77|"Daily dose of music" vinyl record turntable
+78|"Daily dose of music" analog cassette tape
+79|"Daily dose of gaming" game controller
+80|"Dang! Monday already?" old man on motorcycle
+81|"Gen X /jen 'eks/ noun: 1. A generation raised by the TV. 2. Fluent in sarcasm. 3. The last people who know how to disappear without a trace." dictionary definition
+82|"Delicious" retro script
+83|vintage teal rotary phone halftone illustration
+84|rotary phone dial with letters
+85|"Don't try to change him. Unless he's in diapers." safety pin
+86|"I smell dirty work!" retro pop-art woman
+87|"Distinguished Gray" script
+88|"Diving Platforms Blueprint" vintage high-dive tower
+89|"Do not bend, fold, or staple"
+90|"Dodge Ball Survivor"
+91|"Does not compute" broken retro robot
+92|"Please text, don't call" retro yellow rotary phone
+93|"Gen X: We don't care if you like us. Est. 1965-1980" fist with TV remote badge
+94|"Don't give up on your dreams, go back to bed." sleeping man
+95|"Don't Panic" bold text
+96|"Don't shoot the messenger"
+97|"Don't stop believin'" roller skater on Santa Monica Route 66 pier sketch
+98|"Don't worry, I forgot your name, too." typewriter
+99|"Aw, look at that. He must be dreaming about me again." man dreaming of monster truck comic
+100|"Driving slow in the fast lane"
+101|"I have one nerve left, and you're dry humping it"
+102|"My ducks are in a row" pixel ducks scattered
+103|"Dynamite" retro text
+104|"Ear Hair" rabbit in an ear illustration
+105|"Empty Nesters" birds relaxing in hot-tub nest
+106|"Evidence" rubber stamp
+107|"Ew, people." grumpy turtle
+108|"Ew, people." neon grumpy ghost
+109|"Thinking about exercising since 2019"
+110|"May cause eye-rolling"
+111|"I'm your father." "Oh, no!!!" cassette tape and CD cartoon
+112|"Feral" retro yellow text
+113|"Feral" distressed text
+114|"Read the fine print: no."
+115|heart-shaped word search of 80s words (first word you see)
+116|"A penny for your thoughts. Five bucks if they're dirty"
+117|"The five stages of turning 50: denial, anger, bargaining, depression, buying a motorcycle"
+118|"Knower of stuff, fixer of things" red sun
+119|"Fixer of things" text
+120|"Flat Earth Society - The earth is flat, question everything" parody emblem
+121|"WX-Whatever FM - Unhinged & Feral since 1982" retro radio station badge
+122|"For entertainment purposes only"
+123|"For sale by owner (213) 555-0182" red sign
+124|"What do you mean by foreseeable future?" desert highway sunset
+125|"Former Contender" script
+126|"Free Range Human" kid on Big Wheel sketch
+127|"Gain instant success by lowering your standards." typewriter
+128|"Gamer" pixel text
+129|"Gaming because murder is wrong" retro gamer in recliner with arcade
+130|"Garbage in, garbage out"
+131|"Gen X romance: making it work with what we have" snail and tape dispenser
+132|"Gen X because whatever"
+133|"I wish everything was as easy as getting fat" frog on lounge chair
+134|"Is being stupid a profession or are you just gifted?"
+135|"Someone giggled & shat"
+136|"Always give 100% unless you are giving blood"
+137|glitch effect grumpy cat sketch
+138|"Go ask Dad"
+139|"Go ask Mom"
+140|"Golfing because murder is wrong" retro golfer
+141|"Remember when you couldn't wait to grow up?"
+142|"HAHAHA... NO."
+143|"Hair would only slow me down."
+144|"Hair would only slow me down" snail
+145|"The hairy truth is I'm bald"
+146|"Hang in there - it gets worse" retro businessman thumbs up
+147|"Happily analog" retro stripes
+148|"My childhood is mostly hearsay"
+149|pixel heart outline
+150|"Mom!" hedgehog hugging hairbrush
+151|"Here comes the sun" retro sun
+152|"Please do hesitate to contact me"
+153|"High mileage, well maintained" classic muscle car
+154|"Hit me baby one more time" snooze alarm clock 6:59 am
+155|"It isn't hoarding if your stuff is cool" 80s guy with garage full of retro stuff
+156|"Raised on hose water & neglect"
+157|"Raised on hose water and neglect" stencil
+158|"Raised on hose water and neglect" retro script
+159|"Hot Flash [hot-flash] n. Unscheduled sauna experience. No appointment necessary, no warning given."
+160|"I love my smoking hot wife" with lipstick kiss
+161|"How do you want your no... fast or slow?"
+162|"Dad jokes are how eye roll"
+163|"What if there were no hypothetical questions?"
+164|"Due to unfortunate circumstances I am awake" grumpy raccoon with coffee
+165|"I can write in cursive, drive a stick shift, and read an actual map."
+166|"I could be wrong, but I'm not"
+167|"I don't care"
+168|"Don't scare me, I fart easily" chimpanzee sketch
+169|"I had potential" script
+170|"I have no idea what I'm doing"
+171|"How would I know? I just work here"
+172|"If I were a bird, I know who I'd shit on." hippo with beer and burger
+173|"I refuse to comply" red circle
+174|"I speak three languages: English, Spanish and sarcasm"
+175|"I used to care but I take pills for that now"
+176|"I want to break free" singing fish in fishbowl
+177|"At this point, if a clown invited me into the woods, I'd just go"
+178|"I'll be in my office" sailboat retro sunset
+179|"I'll be in my office" turntable
+180|"I'll be in my office" small airplane retro sunset
+181|"I'll be in the garage" orange muscle car
+182|"I'll be in the garage" yellow vintage pickup truck
+183|"I'll be in the garage" chopper motorcycle
+184|"I'll be in the garage" script
+185|"I'm fine" thumbs up from drowning hand
+186|"I'm keeping a list of everybody who wrongs me." typewriter
+187|"Don't follow me, I'm lost too"
+188|"I'm not obsessed with video games..."
+189|"I'm only talking to my dog today."
+190|"I'm ride or die... until 9 PM"
+191|"I'm the secret ingredient" bottle-shaped text
+192|"God loves you and I'm trying"
+193|"Mentally I'm in the woods today" vintage hiker woman
+194|"25¢ Insert coin to play" arcade coin slot
+195|"Instructions not included"
+196|pixel space invaders aliens
+197|"It is what it is and it's not great" sad teddy bear with globe
+198|"IT Support [ahy-tee suh-pawrt] n. Unpaid job title held concurrently at work, at home, and at your parents' house."
+199|"It's not manipulation if you believe me"
+200|"Thank God age is just a number"
+201|"Keep on truckin'" vintage orange pickup with dog
+202|"Keep on truckin'" yellow pickup sunburst
+203|"Surely not everybody was kung fu fighting"
+204|"Latchkey Champion" pixel banana-seat bike
+205|"Latchkey Kid [lach-kee kid] n. 1980s after-school program. Enrollment: automatic. Curriculum: figure it out."
+206|"Lawn Dart Blueprint" vintage lawn dart diagram
+207|"Let's get physical therapy" 80s aerobics couple with knee brace
+208|"Gen X: We don't age, we level up." pixel text
+209|"Life happens, gaming helps" retro gamer with arcade
+210|"Life happens, music helps" turntable
+211|"Some people are like ads, just skip them"
+212|"Awesome like my daughter"
+213|"Limited Edition" neon 80s
+214|"Life happens, music helps" Abraham Lincoln with headphones
+215|Lincoln silhouette walking out of grid (halftone)
+216|"Live a little" script
+217|"Does this shirt make me look bald?" bald eagle in forest
+218|"Lost my mind, back in 5 minutes"
+219|"Lost Signal" glitch text
+220|"No longer under manufacturer support"
+221|"I wear many hats, just not this one." beer drinking helmet hat
+222|"Más amor por favor" retro text
+223|"Meds [medz] n. Candy for grown-ups. Refills required. Fun size available."
+224|"Meets minimum requirements"
+225|"Memories" retro playground slide
+226|"Menopause [men-uh-pawz] n. Puberty's angrier sequel. No trailer, no warning, no skip button."
+227|"Merry-Go-Round Blueprint" vintage playground diagram
+228|"Metal Slide Blueprint" vintage playground diagram
+229|"Be gentle, midlife crisis in progress"
+230|"Miss You" retro BMX bike
+231|"Keep staring at me, I might do a trick" Mona Lisa
+232|"Protons, neutrons, electrons... and morons" atom badge
+233|"Made in U.S.A. - mostly original parts" stamp
+234|"That turd is moving!" "That 'turd' is Frank." birds and snail cartoon
+235|"Music Rules" distressed text
+236|"My babysitter was nine and I survived, get over it"
+237|"My back goes out more than I do"
+238|"My dog thinks I'm cool" retro text
+239|"I don't need ChatGPT, my wife knows everything" retro housewife
+240|"Official Member - The Nap Enthusiast Club - Gen X Division Est. 1970s" badge
+241|"Awake, but at what cost?" grumpy owl with coffee
+242|"No further questions"
+243|"No message, sorry..."
+244|"Shhh... no one cares"
+245|"No pain, no gain" stick figure with pain points "gain zones"
+246|"No photos please"
+247|"No Ragrets" script
+248|"Nobody owes you shit" retro woman shrugging
+249|"If you don't like where you are, move. You're not a tree." tree badge
+250|"Not my first rodeo" bull rider
+251|"Not responsible for lost or stolen items"
+252|"I'm not shy, I just don't like you" shrugging cat
+253|"It's not worth the jail time"
+254|"Odd Ball" 8-ball sketch (number 3)
+255|"Odd duck. So what?" scruffy duck sketch
+256|"Off to make the donuts" man leaving through door sketch
+257|"I read the news today, oh boy"
+258|"Oh hell no"
+259|"Old dog, new tricks" dog napping in hammock
+260|"It's weird being the same age as old people"
+261|"Old School" stick shift knob
+262|"One mental breakdown later..."
+263|"Openly Gray" retro man thumbs up
+264|"Our lips are sealed." floppy disk, VHS and cassette characters
+265|"Out of Office" script
+266|"Pain [peyn] n. A subscription service your body enrolled you in around 45. No option to cancel, terms non-negotiable."
+267|"Everyone's been talking about your paranoia"
+268|"Patience: what you have when..." Napoleon portrait
+269|"Paused since 1987" cat on retro TV with VHS tapes
+270|"Just here for the paycheck"
+271|"Payment Required" sign
+272|"Peaked" distressed text
+273|"A penny for your thoughts, a dollar for your silence"
+274|"I'm a big fan of personal space" astronaut porthole badge
+275|"Pick your poison" TV remote vs game controller
+276|"Pickles are fantastic until you're in one" Washington crossing the Delaware parody
+277|"Portrait of a Gen Xer" cactus in a cap framed
+278|"Today, I decided to spread some positive energy. So I'll keep my mouth shut."
+279|"Pour yourself a cup of sarcasm" coffee mug
+280|"Certified Pre-Owned"
+281|"Press any key" red retro text
+282|"Press any key to start" minimal computer text
+283|"Private Property"
+284|"Please allow 6-8 weeks for processing"
+285|"Professional Whateverer"
+286|"You had me at PTO"
+287|"Rad Dad" retro badge
+288|"Raised by TV" retro TV with color bars
+289|"Raised by wolves" text
+290|"Raised by wolves" wolf head badge
+291|"Raised on hose water and neglect" text
+292|"Raised on PB & J"
+293|"Please be patient, I'm reading the room"
+294|vinyl record melting into a sunset (record sunset)
+295|"Today I broke my personal record for most consecutive days alive"
+296|"For recreational use only"
+297|"Red Rover Survivor" kids holding hands drawing
+298|"Rejected" rubber stamp
+299|"Results may vary"
+300|"Retirement [ri-tahyuhr-muhnt] n. Whatevering on a fixed income."
+301|"Retirement [ri-tahyuhr-muhnt] n. Full-time whatevering."
+302|"Retirement Plan n. A project overdiscussed and underfunded."
+303|"Retirement ★☆☆☆☆ Misleading ad. Multiple pain points."
+304|"Roller Skate" blueprint diagram
+305|"Salt & Pepper"
+306|"Sandwich Generation n. A parent who is also, simultaneously, someone's parent's parent."
+307|"Caution: Sarcasm detected - it's basically honesty with better timing" warning label
+308|"Sarcasm is how I hug" retro pink text
+309|"Sarcasm, it's how I hug" script
+310|"Believe in yourself - Sasquatch" retro sunset Bigfoot
+311|"Schrute Farms Bed & Breakfast" beet (NOTE: The Office reference)
+312|"Fifty is only 14 in Scrabble" Scrabble tiles
+313|"I did the math and we're screwed" worried man in bed
+314|"Second Rodeo"
+315|"Secondhand clothes, secondhand toys, secondhand smoke" checklist
+316|"Metal See-Saw Blueprint" vintage playground diagram
+317|"Selective Hearing [si-lek-tiv heer-ing] n. A skill acquired over twenty years of being asked to 'circle back' in meetings that could've been an email."
+318|"Sellouts!" cowboy watching UFO abduct cows
+319|"Senior discount? Sure. Whatever."
+320|"Seriously?"
+321|"Shake well before use"
+322|"I'm getting too old for this shit in general"
+323|"Aging may have slowed me down but it is yet to shut me up"
+324|"Shut up!" meditating frog
+325|"Silently screaming inside" bird
+326|"Size matters - Pluto, former 'planet' 1930-2006"
+327|"Hair would only slow me down" yellow text
+328|"Hair would only slow me down" stencil
+329|"Smart Ass" smug donkey
+330|"Most people can't tell if I'm being sincere or a smartass. It's kind of a gift."
+331|smiley face wearing headphones
+332|"Gen X: not raised, smoked" retro doctor smoking
+333|"Social vegan: no meet"
+334|"Sold Out!" stamp
+335|"Somebody's therapist knows all about you"
+336|"Someone cares. Not me, but someone." heart with arrow
+337|"Sorry, out of order"
+338|"Sounds like a you problem" text
+339|vinyl record as solar system (space record)
+340|"Sponge-Worthy"
+341|"Still ringing - worth it, no regrets" monkey with bandana, ears ringing from concerts 1989-1996
+342|"Stop pretending" red elephant in the room
+343|"Ever stop to think and forget to start again?"
+344|"Sumbitch" cowboy sketch
+345|"Sumbitch" script
+346|"My memory's so bad I could throw myself a surprise party."
+347|"Suspect" stamp
+348|"Sweet dreams are made of cheese" singing mouse
+349|"Take my advice, I'm not using it" retro businessman
+350|"Talk to the hand" frog cartoon
+351|"The decision is maybe and that's final!!!"
+352|"The first 50 years of childhood are always the hardest."
+353|"The Forgotten Gen" turntable record
+354|"The Gang" kids on BMX bikes
+355|"These are the good old days" dinosaurs and planets
+356|"The light at the end of the tunnel is a train"
+357|"The answer is yes, but are you asking the right questions?"
+358|"Gen X: the unfiltered generation - doctors agree" retro doctor smoking ad
+359|"If things are not going your way... you're in the wrong lane!" classic muscle car
+360|"Therapy is expensive, beer is not" three guys at a bar
+361|"Thermostat Supervisor"
+362|"Things we did / didn't do / want to do / will do / won't do" 80s song-lyric mashup list
+363|"Top Banana" pile of bananas with arrow
+364|"Tough Cookie" cookie sketch
+365|"Can I trade your opinion for a donut?"
+366|"Trouble" distressed text
+367|"Troublemaker" script
+368|"Trust No One" fake moon landing film set sketch
+369|"Tutto Passa" retro man thumbs up (Italian: everything passes)
+370|vintage TV/game computer switch box
+371|"Your two cents have been declined"
+372|"Underdog" script
+373|"Undiagnosed but something ain't right"
+374|"My joints formed a union!"
+375|"Unsupervised and still alive"
+376|"In my defense I was left unsupervised"
+377|"Unwilling Participant" pixel text
+378|"The two unwritten rules of life: 1. 2." (blank)
+379|"Use it!" retro man holding brain
+380|"Use it or lose it" brain line art
+381|"Very impressive. Can't you see my excitement?" unimpressed goat
+382|"Viewer discretion advised"
+383|sunset over water minimal graphic (record sunset)
+384|"Wait, what?" pixel text
+385|"Still trying to walk it off" old sneakers
+386|"Warning: Biohazard" symbol badge
+387|"Come back with a warrant"
+388|"Warranty Expired" stamp
+389|"Life happens, music helps" George Washington with headphones
+390|"I'm Gen X: we do not subscribe under any circumstance." subscribe button
+391|"We raised ourselves" kid jumping BMX bike retro
+392|"You are someone's weird neighbor."
+393|"Well Done" distressed
+394|"Well Seasoned" retro sun
+395|"Well, Sheeyit" script
+396|"Relax, we're all crazy. It's not a competition." man on beach lounger
+397|"What happened in the 80s stays in the 80s" floppy, VHS, cassette characters
+398|"Whatever [wuht-ev-er] interj. Gen X's answer to 62.7% of all questions asked."
+399|"Whatever" repeated retro rainbow text
+400|"Whateverer" script
+401|"Just whelmed, thanks."
+402|"Whiskey Tango Foxtrot" stencil
+403|"Who came first?" chicken and egg in bed
+404|"With a body like this who needs hair?"
+405|"Who peed in the pool?!" kid dog at pool cartoon
+406|"Never laugh at your wife's choices - you're one of them." retro housewife
+407|"Well Seasoned" retro sun (duplicate of 394)
+408|"Woke up bald again" eagle badge
+409|"Woke up bald again" turtle looking in mirror
+410|"Yada yada yada" red retro text
+411|"Yeah, no." retro yellow-orange text
+412|"You are on mute"
+413|"You make a better door than a window!!!" dad yelling at kid blocking TV
+414|"You matter. But not that much."
+415|"Stop making drama, you're not Shakespeare."
+416|"Stop trying to make everybody happy, you're not tequila." tequila bottle
+417|"Yup..., that's an asshole." retro doctor smoking
