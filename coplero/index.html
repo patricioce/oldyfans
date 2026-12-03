@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Coplero</title>
+<meta name="description" content="Simulador de carrera literaria: encarná a un escritor en Buenos Aires, de la vanguardia al Nobel (o a la nota al pie).">
+<style>
+  /* Estética provisoria: se define más adelante. Todo sale de estas variables. */
+  :root {
+    --papel: #f4eee2;
+    --tarjeta: #fffaf0;
+    --tinta: #2b2620;
+    --tenue: #776d60;
+    --acento: #8a2c1f;
+    --borde: #d9cdb8;
+    --bien: #2f6b3a;
+    --mal: #a1342a;
+    --fuente: Georgia, 'Times New Roman', serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --papel: #1c1a17; --tarjeta: #26231f; --tinta: #ece4d6; --tenue: #a59a8a;
+      --acento: #e07a5f; --borde: #3d3831; --bien: #7fbf8a; --mal: #ee8a7d;
+    }
+  }
+  :root[data-theme="dark"] {
+    --papel: #1c1a17; --tarjeta: #26231f; --tinta: #ece4d6; --tenue: #a59a8a;
+    --acento: #e07a5f; --borde: #3d3831; --bien: #7fbf8a; --mal: #ee8a7d;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--papel); color: var(--tinta); font-family: var(--fuente); font-size: 18px; line-height: 1.5; }
+  #app { max-width: 680px; margin: 0 auto; padding: 16px 16px 60px; }
+  h1, h2, h3 { line-height: 1.15; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  .sub { color: var(--tenue); font-size: .85em; }
+  .sello { font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--acento); margin-bottom: .5rem; }
+
+  .portada { text-align: center; padding-top: 12vh; }
+  .portada h1 { font-size: clamp(3rem, 12vw, 5rem); margin: .2em 0; letter-spacing: -.02em; }
+  .portada .bajada { font-size: 1.1rem; color: var(--tenue); max-width: 34ch; margin: 0 auto 2rem; }
+  .nota { font-size: .8rem; color: var(--tenue); margin-top: 2rem; }
+
+  .tarjeta { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 10px; padding: 20px; margin-top: 14px; }
+  .tarjeta.historia { border-left: 4px solid var(--acento); }
+  .texto { font-size: 1.12rem; margin: 0 0 1rem; }
+
+  .opciones { display: flex; flex-direction: column; gap: 10px; }
+  .opcion { text-align: left; background: transparent; border: 1px solid var(--borde); border-radius: 8px; padding: 12px 14px; transition: background .15s, border-color .15s; }
+  .opcion:hover, .opcion:focus-visible { border-color: var(--acento); background: color-mix(in srgb, var(--acento) 7%, transparent); outline: none; }
+  .opcion small { display: block; color: var(--tenue); font-size: .85rem; margin-top: 2px; }
+  .chip-des { font-size: .75rem; color: var(--acento); white-space: nowrap; }
+
+  .primario, .secundario { border-radius: 8px; padding: 12px 18px; border: 1px solid var(--tinta); }
+  .primario { background: var(--tinta); color: var(--papel); }
+  .secundario { background: transparent; }
+  .link { background: none; border: 0; color: var(--tenue); padding: 8px 0; margin-top: 10px; }
+  .fila { display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end; margin-top: 16px; align-items: center; }
+  .fila.col { flex-direction: column; align-items: stretch; max-width: 360px; margin: 0 auto; }
+  .resultado .primario { margin-left: auto; }
+
+  .estado { position: sticky; top: 0; z-index: 5; background: var(--papel); padding: 10px 0 8px; border-bottom: 1px solid var(--borde); }
+  .quien { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: .95rem; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px 12px; margin-top: 8px; }
+  .stat { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 5px; font-size: .7rem; align-items: center; }
+  .stat .ico { grid-row: span 2; font-size: .95rem; }
+  .stat .lbl { color: var(--tenue); }
+  .barra { display: inline-block; height: 6px; background: var(--borde); border-radius: 3px; overflow: hidden; width: 100%; vertical-align: middle; }
+  .barra i { display: block; height: 100%; background: var(--tinta); transition: width .5s; }
+  .stat.inv .barra i { background: var(--acento); }
+  .paginas { font-size: .72rem; color: var(--tenue); margin-top: 6px; display: flex; gap: 6px; align-items: center; }
+  .paginas .barra { width: 120px; }
+  .progreso { height: 2px; background: var(--borde); margin-top: 8px; }
+  .progreso i { display: block; height: 100%; background: var(--acento); }
+
+  .deltas { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 6px; }
+  .delta { font-size: .78rem; border-radius: 99px; padding: 2px 10px; border: 1px solid currentColor; }
+  .delta.bien { color: var(--bien); } .delta.mal { color: var(--mal); }
+
+  textarea, input { width: 100%; font: inherit; color: var(--tinta); background: var(--papel); border: 1px solid var(--borde); border-radius: 8px; padding: 12px; }
+  textarea { resize: vertical; min-height: 90px; font-style: italic; }
+  textarea:focus, input:focus { outline: 2px solid var(--acento); outline-offset: 1px; }
+  label { display: block; margin-bottom: 12px; font-size: .9rem; color: var(--tenue); }
+  label input { margin-top: 4px; }
+  .contador { font-size: .75rem; color: var(--tenue); margin-top: 4px; min-height: 1em; }
+  .poema { font-style: italic; border-left: 3px solid var(--borde); margin: 0 0 12px; padding: 4px 0 4px 14px; }
+  .hueco { color: var(--acento); }
+
+  .correccion { border-bottom: 1px dashed var(--borde); margin-bottom: 14px; padding-bottom: 12px; }
+  .escrito { font-style: italic; margin: 0 0 10px; padding-left: 14px; border-left: 3px solid var(--acento); }
+  .puntaje { display: flex; align-items: baseline; gap: 10px; }
+  .puntaje .num { font-size: 2.4rem; font-weight: bold; }
+  .puntaje .veredicto { font-size: 1.1rem; color: var(--acento); }
+  .critica { margin: 4px 0; color: var(--tenue); font-size: .92rem; }
+  .notas { margin: 6px 0 0; padding-left: 18px; font-size: .85rem; color: var(--tenue); }
+
+  .nota-ayuda { font-size: .8rem; color: var(--tenue); border-top: 1px solid var(--borde); margin-top: 16px; padding-top: 10px; }
+  .nota-ayuda.grande { font-size: .9rem; border: 1px solid var(--borde); border-radius: 8px; padding: 12px; }
+
+  .final { padding-top: 24px; }
+  .final h1 { font-size: clamp(2.2rem, 9vw, 3.4rem); margin: .1em 0; }
+  .final h2 { color: var(--acento); font-style: italic; font-weight: normal; margin: 0 0 .4em; }
+  .final h3 { margin-top: 2rem; border-bottom: 1px solid var(--borde); padding-bottom: 4px; font-size: 1rem; text-transform: uppercase; letter-spacing: .06em; }
+  .bajada { color: var(--tenue); }
+  .epitafio { font-style: italic; font-size: 1.2rem; text-align: center; border: 1px solid var(--borde); border-radius: 8px; padding: 16px; margin: 16px 0; }
+  .obra li, .crono li { margin-bottom: 8px; }
+  .crono { font-size: .9rem; }
+  .final-stats .lbl { font-size: .72rem; }
+  .antologia { display: flex; flex-direction: column; gap: 12px; }
+  .pieza { border-left: 3px solid var(--borde); padding-left: 12px; font-style: italic; }
+  .pieza .sub { font-style: normal; }
+  .pieza .previo { color: var(--tenue); }
+
+  @media (max-width: 480px) {
+    body { font-size: 17px; }
+    .stats { grid-template-columns: repeat(4, 1fr); gap: 4px 8px; }
+    .stat .lbl { font-size: .6rem; }
+    .tarjeta { padding: 16px; }
+  }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="js/datos.js"></script>
+<script src="js/desafios.js"></script>
+<script src="js/eventos.js"></script>
+<script src="js/motor.js"></script>
+</body>
+</html>
