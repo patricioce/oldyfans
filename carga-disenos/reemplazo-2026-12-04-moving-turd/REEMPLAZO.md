@@ -11,8 +11,9 @@ Producto existente (no se creó uno nuevo):
    - Clara (tinta blanca, un área por color): Black, Navy, Charcoal, Military Green.
    - La oscura nueva resultó idéntica píxel a píxel a la anterior (Printify devolvió el mismo id de imagen).
    - Estado anterior guardado en `backup-printify-antes.json`.
-2. Shopify tenía solo 4 colores (Black, Navy, Charcoal, Military Green) aunque Printify tenía 7 habilitados.
-   Se republicó desde Printify solo con variantes (sin título, descripción, tags ni fotos) para sumar
-   White, Sport Grey e Ice Grey, se reemplazaron las fotos por los 7 mockups de `mockups/Moving Turd/`
-   (uno por color, asignado a sus variantes) y se dejó price 29.99 / compare_at 42.85 y Vendor OldyFans.
-   El producto sigue ACTIVO.
+2. Shopify tiene solo 4 colores (Black, Navy, Charcoal, Military Green) aunque Printify tiene 7 habilitados.
+   Se pidió republicar desde Printify (sin fotos) dos veces (11:55 y 12:08 UTC-0 del 2026-12-04): la API respondió OK,
+   pero en 30 min Printify no tocó el producto en Shopify (sigue con 23 variantes y las 4 fotos viejas).
+   PENDIENTE: revisar en Printify por qué no publica; cuando Shopify tenga los 7 colores, cargar los mockups con
+   `python3 scripts/shopify_mockups.py --printify-id 6a18b41c3144b1f75e0f158f --dir "<este lote>/mockups/Moving Turd" --apply --replace --keep-status --order "Black,Navy,Military Green,Charcoal,White,Sport Grey,Ice Grey"`
+   y después `repair_products.py --handle moving-turd-t-shirt`.
