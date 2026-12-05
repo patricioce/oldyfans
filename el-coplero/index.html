@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El Coplero · dirección visual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Pixelify+Sans:wght@500;700&family=VT323&display=swap" rel="stylesheet">
+<style>
+/* VOICE: homenaje cariñoso y ácido a la aventura educativa EGA/VGA; papel, tinta y lámparas de bar.
+   IDEA: el «Legajo»: cada vida es un expediente del Archivo de las Letras, con fichas, sellos de goma y foto abrochada.
+   PICTURE: escenas pixel art de bares porteños (SVG de rectángulos) dentro de la ficha; la maqueta jugable arriba de todo.
+   COLOUR and TYPE: 16 colores EGA propios (marino, papel, tinta, bronce, vino); Pixelify Sans, VT323 y Courier Prime.
+   LAYOUT: maqueta en un «monitor» de 720px; debajo, la guía A–G con muestras vivas y código para copiar. */
+</style>
+<style id="kit">
+/* ===== El Coplero · kit «Legajo» (CSS puro) ===== */
+:root{
+  --ink:#0c0a1a;--mar:#1b2a5c;--azul:#2f5fa8;--cel:#6fa3d8;
+  --pap:#f2e6c8;--pas:#d9c49a;--bla:#fffaf0;--mad:#8a6a3f;
+  --caf:#4a2f1e;--bro:#c8a24a;--luz:#f5d76e;--ver:#1f7a4a;
+  --roj:#b8322a;--vin:#7a1f45;--piz:#3d3d4a;--gri:#9a98a8;
+  /* roles */
+  --fondo:var(--mar);--hoja:var(--pap);--tinta:var(--ink);--tenue:var(--piz);
+  --marco:var(--ink);--barra:var(--azul);--bis-luz:var(--bla);--bis-sombra:var(--pas);
+  --hover:var(--cel);--renglon:var(--cel);
+  --f-tit:'Pixelify Sans',system-ui,sans-serif;--f-ui:'VT323',ui-monospace,monospace;
+  --f-txt:'Courier Prime','Courier New',monospace;
+}
+.noche{ /* misma paleta, otros roles */
+  --fondo:var(--ink);--hoja:var(--mar);--tinta:var(--pap);--tenue:var(--gri);
+  --marco:var(--ink);--barra:var(--vin);--bis-luz:var(--azul);--bis-sombra:var(--ink);
+  --hover:var(--azul);--renglon:var(--azul);
+}
+/* Ventana / ficha */
+.win{background:var(--hoja);color:var(--tinta);border:3px solid var(--marco);
+  box-shadow:inset 2px 2px 0 var(--bis-luz),inset -3px -3px 0 var(--bis-sombra),6px 6px 0 var(--ink);margin:0 0 20px}
+.win-t{display:flex;align-items:center;gap:10px;background:var(--barra);color:var(--bla);
+  font:20px/1 var(--f-ui);padding:6px 10px;border-bottom:3px solid var(--marco)}
+.win-t::after{content:"";flex:1;min-width:24px;height:9px;opacity:.55;
+  background:repeating-linear-gradient(var(--bla) 0 1px,transparent 1px 3px)}
+.win-b{padding:14px 16px 16px}
+/* Botón de opción */
+.btn{display:flex;align-items:flex-start;gap:10px;width:100%;min-height:48px;text-align:left;cursor:pointer;
+  font:17px/1.4 var(--f-txt);color:var(--tinta);background:var(--hoja);border:3px solid var(--marco);padding:10px 12px;
+  box-shadow:inset 2px 2px 0 var(--bis-luz),inset -3px -3px 0 var(--bis-sombra),4px 4px 0 var(--ink)}
+.btn .k{flex:none;font:20px/1.1 var(--f-ui);background:var(--marco);color:var(--hoja);padding:0 6px;margin-top:1px}
+.btn small{display:block;font-size:15px;color:var(--tenue)}
+.btn:hover{background:var(--hover)}
+.btn:focus-visible{outline:3px dashed var(--luz);outline-offset:3px}
+.btn:active,.btn[aria-pressed=true]{transform:translate(4px,4px);
+  box-shadow:inset 3px 3px 0 var(--bis-sombra),inset -2px -2px 0 var(--bis-luz)}
+.btn.prim{background:var(--azul);color:var(--bla);justify-content:center;font-weight:700}
+.btn.prim:hover{background:var(--cel);color:var(--ink)}
+/* Barra de stat (10 segmentos) */
+.stat{font:19px/1 var(--f-ui);color:var(--tinta)}
+.stat .r{display:flex;justify-content:space-between;gap:4px}
+.stat .bar{display:block;position:relative;height:12px;margin-top:3px;border:2px solid var(--marco);background:var(--hoja)}
+.stat .fill{position:absolute;inset:0 auto 0 0;width:calc(var(--v)*1%);background:var(--c,var(--azul));transition:width .7s steps(10)}
+.stat .bar::after{content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),var(--hoja) calc(10% - 2px) 10%)}
+.stat.bajo{--c:var(--roj)}
+.stat.inv{--c:var(--vin)}
+.stat.inv .l::after{content:" ▼"}
+/* Sello de goma */
+.sello{display:inline-block;font:21px/1 var(--f-ui);color:var(--roj);border:4px double var(--roj);
+  padding:4px 10px;transform:rotate(-4deg);background:color-mix(in srgb,var(--hoja) 85%,transparent);
+  -webkit-mask:repeating-linear-gradient(55deg,#000 0 7px,#0009 7px 8px);mask:repeating-linear-gradient(55deg,#000 0 7px,#0009 7px 8px)}
+/* Chip +/- */
+.chip{display:inline-flex;align-items:center;gap:4px;font:20px/1 var(--f-ui);padding:5px 10px;color:var(--bla);background:var(--ver);
+  clip-path:polygon(0 3px,3px 3px,3px 0,calc(100% - 3px) 0,calc(100% - 3px) 3px,100% 3px,100% calc(100% - 3px),calc(100% - 3px) calc(100% - 3px),calc(100% - 3px) 100%,3px 100%,3px calc(100% - 3px),0 calc(100% - 3px))}
+.chip.menos{background:var(--roj)}
+.chip.vicio{background:var(--vin)}
+/* Área de texto del desafío */
+.tx{display:block;width:100%;min-height:136px;resize:vertical;font:17px/32px var(--f-txt);color:var(--tinta);
+  padding:0 12px;border:3px solid var(--marco);caret-color:var(--roj);
+  background:var(--hoja) repeating-linear-gradient(transparent 0 31px,var(--renglon) 31px 32px) local;
+  box-shadow:inset 3px 3px 0 var(--bis-sombra)}
+.tx:focus{outline:3px dashed var(--luz);outline-offset:3px}
+/* Puntaje grande */
+.score{font:700 clamp(84px,26vw,136px)/.9 var(--f-tit);color:var(--tinta);
+  text-shadow:4px 4px 0 var(--sc,var(--bro)),8px 8px 0 var(--ink)}
+/* Animaciones (apagables) */
+@keyframes parpadeo{50%{opacity:0}}
+.cursor::after{content:"▌";color:var(--roj);animation:parpadeo 1s steps(1) infinite}
+.quieto *,.quieto *::after{animation:none!important;transition:none!important}
+@media (prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+/* ===== página de la guía ===== */
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--mar);color:var(--pap);font:17px/1.55 var(--f-txt);overflow-x:clip;
+  background-image:radial-gradient(#ffffff10 1px,transparent 1px);background-size:4px 4px}
+.band{padding:clamp(24px,4vw,56px) max(4vw,14px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-tit);line-height:1.05;text-wrap:balance;margin:0 0 12px}
+h1{font-size:clamp(34px,6vw,52px);color:var(--luz);text-shadow:3px 3px 0 var(--ink)}
+h2{font-size:clamp(28px,4vw,36px);color:var(--luz);text-shadow:2px 2px 0 var(--ink)}
+h3{font-size:22px}
+p{max-width:68ch}
+a{color:var(--luz)}
+.lead{font-size:18px;max-width:62ch}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none;font:20px/1 var(--f-ui)}
+.toc a{display:inline-block;padding:8px 10px;background:var(--ink);color:var(--pap);text-decoration:none;border:2px solid var(--azul)}
+.toc a:hover{background:var(--azul)}
+section+section{border-top:4px solid var(--ink)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;align-items:start}
+pre{overflow-x:auto;background:var(--ink);color:var(--pap);font:14px/1.5 ui-monospace,Menlo,monospace;padding:14px;border:3px solid var(--azul);max-height:420px;margin:0}
+code{overflow-wrap:anywhere}
+.copy{font:20px/1 var(--f-ui);background:var(--luz);color:var(--ink);border:3px solid var(--ink);padding:8px 12px;cursor:pointer;min-height:44px;margin:0 0 10px}
+.copy:focus-visible{outline:3px dashed var(--bla);outline-offset:2px}
+.muestra{color:var(--tinta)}
+.nota{font-size:15px;color:var(--gri)}
+
+/* maqueta: el monitor */
+.ctrl{display:flex;flex-wrap:wrap;gap:6px;margin:0 auto 14px;max-width:720px}
+.ctrl button{font:19px/1 var(--f-ui);min-height:40px;padding:6px 10px;background:var(--ink);color:var(--pap);border:2px solid var(--azul);cursor:pointer}
+.ctrl button[aria-pressed=true]{background:var(--luz);color:var(--ink);border-color:var(--ink)}
+.ctrl .sep{flex-basis:100%;height:0}
+.juego{max-width:720px;margin:0 auto;background:var(--fondo);border:4px solid var(--ink);box-shadow:0 0 0 4px var(--piz),10px 10px 0 4px var(--ink);color:var(--tinta)}
+.pant{padding:16px 12px 8px;min-height:520px}
+@media(min-width:600px){.pant{padding:22px 22px 10px}}
+
+/* HUD */
+.hud{position:sticky;top:0;z-index:5;background:var(--hoja);border-bottom:4px solid var(--marco);padding:8px 10px 10px;color:var(--tinta)}
+.hud-1{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;font:20px/1.1 var(--f-ui)}
+.hud-1 b{font:700 20px/1 var(--f-tit);margin-right:auto}
+.hud-1 .plg{font:inherit;background:none;border:2px solid var(--marco);color:var(--tinta);min-height:32px;padding:0 8px;cursor:pointer}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 12px;margin-top:8px}
+.stats .sh{display:none}
+@media(max-width:560px){.stats .lg{display:none}.stats .sh{display:inline}.stats{gap:5px 8px}}
+.hud.cerrado .stats{display:none}
+.hud-2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px;margin-top:8px;font:18px/1 var(--f-ui)}
+.vida{position:relative;height:12px;margin-top:3px;border:2px solid var(--marco);
+  background:repeating-linear-gradient(90deg,var(--hoja) 0 calc(16.66% - 2px),var(--marco) calc(16.66% - 2px) 16.66%)}
+.vida i{position:absolute;top:-5px;width:6px;height:18px;background:var(--roj);left:calc(var(--p)*1% - 3px);transition:left .7s steps(6)}
+.man{--c:var(--bro)}
+
+/* ilustración */
+.ilu{position:relative;aspect-ratio:16/9;background:var(--ink);border-bottom:3px solid var(--marco);overflow:hidden}
+.ilu svg{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.ilu .sello{position:absolute;right:10px;bottom:12px}
+.narr{font-size:17px;margin:0;min-height:3em}
+@media(min-width:600px){.narr{font-size:18px}}
+.opts{display:grid;gap:12px;margin:0 0 18px}
+.acc{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.acc .btn b{display:block}
+.alarma .win-t{background:var(--roj)}
+.alarma .win{animation:none}
+.retr{display:flex;gap:14px;align-items:center;padding:14px 16px;background:var(--fondo);border-bottom:3px solid var(--marco)}
+.retr svg{width:112px;height:112px;flex:none;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.retr .who{font:700 24px/1.05 var(--f-tit);color:var(--luz)}
+.retr .who small{display:block;font:18px/1.2 var(--f-ui);color:var(--pap);margin-top:6px}
+.bares{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-bottom:18px}
+.bar-c{display:block;padding:0;text-align:left}
+.bar-c .ilu{border-bottom:3px solid var(--marco)}
+.bar-c .tx-c{padding:10px 12px 12px}
+.bar-c b{display:block;font:700 20px/1.1 var(--f-tit);margin-bottom:4px}
+.poema{font:17px/32px var(--f-txt);margin:10px 0 0;padding:0 0 0 2.4em;list-style:none;counter-reset:v}
+.poema li{counter-increment:v;position:relative}
+.poema li::before{content:counter(v);position:absolute;left:-2.2em;font:18px/32px var(--f-ui);color:var(--tenue)}
+.cont{display:flex;flex-wrap:wrap;gap:6px 16px;font:19px/1.2 var(--f-ui);margin:10px 0 14px;color:var(--tenue)}
+.cont .ok{color:var(--ver)}.noche .cont .ok{color:var(--cel)}
+.cont .no{color:var(--roj)}.noche .cont .no{color:var(--luz)}
+.fila{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px}
+.tabs{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}
+.tabs button{font:19px/1 var(--f-ui);min-height:40px;padding:6px 12px;border:2px solid var(--marco);background:var(--hoja);color:var(--tinta);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--marco);color:var(--hoja)}
+blockquote{margin:0 0 16px;padding:10px 14px;border-left:6px solid var(--bro);font:italic 17px/1.6 var(--f-txt);white-space:pre-line;background:color-mix(in srgb,var(--bis-sombra) 40%,transparent)}
+.res-top{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 22px;margin:4px 0 14px}
+.res-top .sello{font-size:26px}
+.medio{font-size:17px;margin:0 0 12px}
+.medio b{font-weight:700}
+.notas{margin:0 0 14px;padding-left:1.2em;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.toast{font:19px/1.3 var(--f-ui);background:var(--luz);color:var(--ink);border:3px solid var(--ink);padding:8px 12px;margin:0 0 14px}
+.portada{position:relative;min-height:560px;display:grid;place-items:center;padding:20px 12px;overflow:hidden}
+.portada>.ilu{position:absolute;inset:0;aspect-ratio:auto;border:0}
+.portada .win{position:relative;width:min(100%,420px);text-align:center;margin:0}
+.titulo{font:700 clamp(44px,13vw,64px)/.95 var(--f-tit);color:var(--luz);text-shadow:3px 3px 0 var(--ink),6px 6px 0 var(--roj);margin:6px 0 10px}
+.portada .opts{margin:16px 0 4px}
+
+/* guía */
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0}
+.sw{background:var(--ink);border:2px solid var(--ink);font:15px/1.3 var(--f-txt);color:var(--pap)}
+.sw i{display:block;height:54px;border-bottom:2px solid var(--ink)}
+.sw div{padding:6px 8px}
+.sw b{font:20px/1 var(--f-ui);display:block}
+.tipo .win-b>div{border-bottom:2px dashed var(--pas);padding:10px 0}
+.tipo .win-b>div:last-child{border:0}
+.tipo small{display:block;font:15px/1.3 var(--f-txt);color:var(--piz)}
+.vars{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.vars button{font:19px/1 var(--f-ui);min-height:40px;padding:6px 10px;background:var(--ink);color:var(--pap);border:2px solid var(--azul);cursor:pointer}
+.vars button[aria-pressed=true]{background:var(--luz);color:var(--ink)}
+.retratos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}
+.retratos figure{margin:0;background:var(--pap);color:var(--ink);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.retratos svg{display:block;width:100%;aspect-ratio:1}
+.retratos figcaption{font:18px/1.15 var(--f-ui);padding:6px 8px;border-top:3px solid var(--ink)}
+.retratos figcaption small{display:block;color:var(--piz);font-size:16px}
+.cardwrap{max-width:432px}
+.cardwrap canvas{width:100%;height:auto;display:block;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.pantallas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.pantallas .win-b p{margin:0 0 8px;font-size:16px}
+ul.l{padding-left:1.2em}ul.l li{margin:0 0 6px}
+</style>
+</head>
+<body>
+
+<section class="band" id="maqueta">
+ <div class="wrap">
+  <h1>El Coplero: el legajo de una vida literaria</h1>
+  <p class="lead">Dirección visual «Legajo EGA». Abajo de la maqueta están el concepto, la paleta, las tipografías, los componentes en CSS, las escenas, los retratos y las animaciones, cada uno con código para copiar.</p>
+  <ul class="toc">
+   <li><a href="#maqueta">H · Maqueta</a></li><li><a href="#concepto">A · Concepto</a></li><li><a href="#paleta">B · Paleta</a></li>
+   <li><a href="#tipos">C · Tipografía</a></li><li><a href="#componentes">D · Componentes</a></li><li><a href="#escenas">E · Escenas</a></li>
+   <li><a href="#retratos">F · Retratos</a></li><li><a href="#movimiento">G · Animación</a></li><li><a href="#pantallas">Las 9 pantallas</a></li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="ctrl" id="ctrl" aria-label="Pantallas de la maqueta">
+  <button data-go="portada">Portada</button><button data-go="evento">Evento</button><button data-go="acciones">Acciones</button>
+  <button data-go="bares">Bares</button><button data-go="desafio">Desafío</button><button data-go="resultado">Resultado</button>
+  <span class="sep"></span>
+  <button id="t-noche" aria-pressed="false">Variante noche</button><button id="t-anim" aria-pressed="true">Animación: sí</button>
+ </div>
+ <div class="juego" id="juego">
+  <header class="hud" id="hud" hidden></header>
+  <main class="pant" id="pant"></main>
+ </div>
+ <p class="nota" style="text-align:center;margin:14px auto 0">Datos de ejemplo. Probá los botones: la maqueta recorre evento → acciones → bar → desafío → resultado.</p>
+</section>
+
+<section class="band" id="concepto"><div class="wrap grid2">
+ <div>
+  <h2>A · Concepto: el legajo</h2>
+  <p>La interfaz imita un <b>legajo del «Archivo General de las Letras»</b>: fichas de cartulina con marco grueso, una foto abrochada (la ilustración del lugar), sellos de goma, renglones de máquina de escribir y botones de acción como en las aventuras de época, cuando un detective seguía pistas de ciudad en ciudad.</p>
+  <p>Encaja con un escritor porteño porque la literatura argentina vive de archivos, revistas, mesas de café y prontuarios: la vida del jugador se va armando como un expediente que alguien, algún día, va a sacar de un cajón. El humor ácido sale solo: la burocracia de la gloria, sellada y archivada.</p>
+ </div>
+ <div class="win muestra"><div class="win-t">Legajo n.º 1946-0417</div>
+  <div class="win-b"><p style="margin:0 0 10px">Ficha, sello, foto y renglón: cuatro piezas que se repiten en las nueve pantallas.</p>
+   <span class="sello">Historia argentina · 1976</span></div></div>
+</div></section>
+
+<section class="band" id="paleta"><div class="wrap">
+ <h2>B · Paleta de 16 colores</h2>
+ <p>Una paleta propia con la lógica de la EGA: pocos colores, planos y sin degradés. Cada stat tiene un único color con significado: azul es neutro, verde sube, rojo baja y vino es el vicio, siempre.</p>
+ <div class="swatches" id="swatches"></div>
+ <h3 style="color:var(--luz)">Variante noche</h3>
+ <p>La noche no agrega colores: reparte los mismos 16 en otros roles. El fondo pasa a tinta, las fichas a marino, el texto a papel y la barra de título a vino. Se activa de noche en el reloj del juego (de 22 a 6) o en la crisis. Probala con «Variante noche» en la maqueta.</p>
+ <button class="copy" data-copy="kitvars">Copiar variables CSS</button>
+ <pre id="kitvars"></pre>
+</div></section>
+
+<section class="band" id="tipos"><div class="wrap grid2">
+ <div>
+  <h2>C · Tipografía</h2>
+  <ul class="l">
+   <li><b>Pixelify Sans 700</b> para el título, los encabezados y el puntaje. Pixel art que se lee y tiene tildes y eñes. En celular, nunca menos de 22px.</li>
+   <li><b>VT323</b> para la interfaz: HUD, chips, sellos, contadores y barras de título. Como tiene la altura de x chica, el mínimo es 18px y lo ideal en celular es 19 a 20px.</li>
+   <li><b>Courier Prime</b> para todo lo que se lee de corrido: narración, opciones, reseñas y lo que escribe el jugador. 17px en celular y 18px en escritorio, con interlineado de 1,5. Nunca menos de 15px.</li>
+   <li>Press Start 2P queda descartada para el texto: es tan ancha que a 390px entran unas 20 letras por línea.</li>
+  </ul>
+  <pre>&lt;link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;family=Pixelify+Sans:wght@500;700&amp;family=VT323&amp;display=swap" rel="stylesheet"&gt;</pre>
+ </div>
+ <div class="win muestra tipo"><div class="win-t">Muestrario</div><div class="win-b">
+  <div><span style="font:700 44px/1 var(--f-tit)">El Coplero</span><small>Pixelify Sans 700 · 44px · título</small></div>
+  <div><span style="font:700 26px/1.1 var(--f-tit)">¿Qué hacés con este tiempo?</span><small>Pixelify Sans 700 · 26px · encabezado de pantalla</small></div>
+  <div><span style="font:20px/1 var(--f-ui)">Talento 58 · Fama 31 · Vicio 67 ▼ · 1976 · 34 años</span><small>VT323 · 20px · HUD y chips</small></div>
+  <div><span style="font:17px/1.5 var(--f-txt)">Editorial Sudestada te ofrece publicar tu poemario. El contrato tiene catorce páginas y ninguna habla de plata.</span><small>Courier Prime · 17px · narración</small></div>
+  <div><span style="font:italic 17px/1.5 var(--f-txt)">Según la revista Sur: «Un verso que Buenos Aires no merecía.»</span><small>Courier Prime itálica · 17px · reseñas y citas</small></div>
+ </div></div>
+</div></section>
+
+<section class="band" id="componentes"><div class="wrap">
+ <h2>D · Componentes</h2>
+ <p>Todos usan los roles de la paleta (<code>--hoja</code>, <code>--tinta</code>, <code>--marco</code>…), así que la variante noche sale sola. El bisel de los botones se hace con dos <code>box-shadow</code> internos y la sombra dura con uno externo. Al apretar, se invierten los internos, se quita el externo y el botón baja 4px.</p>
+ <div class="grid2">
+  <div class="muestra">
+   <div class="win"><div class="win-t">Ventana / ficha</div><div class="win-b">
+    <div class="opts" style="margin:0 0 16px">
+     <button class="btn"><span class="k">A</span><span>Normal</span></button>
+     <button class="btn" style="background:var(--hover)"><span class="k">B</span><span>Hover (o foco con teclado)</span></button>
+     <button class="btn" aria-pressed="true"><span class="k">C</span><span>Presionado</span></button>
+    </div>
+    <div class="stat" style="--v:58"><span class="r"><span class="l">Talento</span><span>58</span></span><span class="bar"><span class="fill"></span></span></div>
+    <div class="stat bajo" style="--v:12;margin-top:8px"><span class="r"><span class="l">Plata (en peligro, menos de 25)</span><span>12</span></span><span class="bar"><span class="fill"></span></span></div>
+    <div class="stat inv" style="--v:67;margin-top:8px"><span class="r"><span class="l">Vicio (inversa)</span><span>67</span></span><span class="bar"><span class="fill"></span></span></div>
+    <p style="margin:18px 0 12px"><span class="sello">Historia argentina · 1976</span></p>
+    <div class="chips"><span class="chip">▲ +3 Talento</span><span class="chip menos">▼ −2 Ánimo</span><span class="chip vicio">▲ +2 Vicio</span></div>
+    <textarea class="tx" aria-label="Área de texto de muestra">pero se vende muy mal»</textarea>
+    <div class="res-top" style="margin-top:14px"><span class="score" style="--sc:var(--ver)">87</span><span class="sello" style="color:var(--ver);border-color:var(--ver)">Notable</span></div>
+   </div></div>
+  </div>
+  <div><button class="copy" data-copy="kitcss">Copiar CSS del kit</button><pre id="kitcss"></pre>
+   <p class="nota">Los chips llevan ▲ o ▼ además del color, así el cambio se entiende también sin distinguir colores. El vicio usa vino tanto si sube como si baja, porque su lectura es al revés.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="escenas"><div class="wrap">
+ <h2>E · Escenas en pixel art, sin imágenes</h2>
+ <p>Cada escena es un SVG de 160×90 «píxeles» hecho solo con <code>&lt;rect&gt;</code> y <code>shape-rendering="crispEdges"</code>, así que escala nítida a cualquier tamaño y pesa unos pocos KB. Las escenas se arman con unas diez piezas reutilizables y una ficha de configuración por lugar.</p>
+ <div class="vars" id="vars"></div>
+ <div class="grid2">
+  <div><div class="win muestra"><div class="win-t" id="esc-tit">Café Tortoni · noche</div><div class="ilu" id="esc-ilu"></div>
+   <div class="win-b"><p id="esc-txt" style="margin:0 0 12px;font-size:16px"></p><button class="copy" id="copysvg">Copiar este SVG</button></div></div></div>
+  <div>
+   <h3 style="color:var(--luz)">Piezas</h3>
+   <ul class="l">
+    <li><b>Pared</b>: un color arriba, otro abajo y una textura (<i>paneles</i> de boiserie, <i>ladrillo</i>, <i>pop</i>).</li>
+    <li><b>Techo</b>: <i>vitral</i> de vidrios de colores emplomados o una cornisa lisa.</li>
+    <li><b>Piso</b>: <i>damero</i>, <i>madera</i> o <i>calcárea</i>.</li>
+    <li><b>Ventana</b>: marco de madera y cielo de día o de noche. Del otro lado puede haber un <i>árbol</i>, un <i>farol</i> o un <i>neón</i> con texto.</li>
+    <li><b>Lámpara</b>: <i>globo</i> (1920), <i>colgante</i> (1960) o <i>tubo</i> fluorescente (1990 en adelante), cada una con su halo.</li>
+    <li><b>Mesa</b>: de <i>mármol</i>, <i>fórmica</i> o <i>madera</i>, con sillas, taza y papel.</li>
+    <li><b>Persona</b>: cabeza de papel sin rasgos, cuerpo de color y accesorios (sombrero, boina, anteojos, cigarrillo). Puede estar sentada o ser un mozo.</li>
+    <li><b>Columnas</b>, <b>espejo</b>, <b>estantes</b> con libros, <b>cartel</b> de bronce, y de utilería máquina de escribir, botella, televisor y laptop.</li>
+   </ul>
+   <h3 style="color:var(--luz)">Variaciones por época</h3>
+   <ul class="l">
+    <li><b>Vanguardia 1922</b>: lámparas globo, sombreros, mármol, techos de vitral, y todo con un velo café al 15%.</li>
+    <li><b>El Boom 1960</b>: colgantes, fórmica, paredes pop, polera y barba.</li>
+    <li><b>Los 90</b>: tubos, neón en la ventana, televisor en un rincón.</li>
+    <li><b>Siglo XXI</b>: laptop sobre la mesa y la ventana con un árbol pelado.</li>
+   </ul>
+   <p class="nota">Las configuraciones (<code>SC</code>) y las piezas están en el <code>&lt;script&gt;</code> de esta página, entre los comentarios <code>ESCENAS</code>. Se usan así: <code>el.innerHTML = escena('tortoni')</code>.</p>
+  </div>
+ </div>
+</div></section>
+
+<section class="band" id="retratos"><div class="wrap">
+ <h2>F · Retratos de escritores</h2>
+ <div class="grid2">
+  <div>
+   <p>Todos los retratos salen de una misma grilla de 16×16: un busto con la cara en blanco de papel, como un grabado o una foto carnet sin revelar. A ese busto se le suman capas de rasgos.</p>
+   <ul class="l">
+    <li><b>Nunca se dibujan ojos, nariz ni boca.</b> El parecido viene de los objetos (anteojos, sombrero, boina, cigarrillo, corbata, collar) y del peinado, nunca de exagerar la cara o el cuerpo.</li>
+    <li>Cada retrato lleva como máximo tres capas y siempre va con el nombre debajo. El parecido es iconográfico, no fisonómico.</li>
+    <li>La cara es color papel para todos, sin tono de piel. No se usan rasgos de discapacidad, enfermedad, edad avanzada ni etnia como «marca».</li>
+    <li>El fondo indica la época (1922 bronce, 1960 azul, 90 vino, 2001 pizarra) y no la persona.</li>
+    <li>El jugador usa el mismo sistema: elige dos rasgos en la creación de personaje.</li>
+   </ul>
+   <p class="nota">Capas disponibles: corto, peinado, flequillo, largo, sombrero, boina, anteojos, bigote, barba, cigarrillo, corbata, moño, collar y polera.</p>
+  </div>
+  <div class="retratos" id="retgrid"></div>
+ </div>
+</div></section>
+
+<section class="band" id="movimiento"><div class="wrap grid2">
+ <div>
+  <h2>G · Animación, tres y apagables</h2>
+  <ul class="l">
+   <li><b>Tipeo</b>: la narración aparece letra por letra, a unas 45 por segundo. Un toque la completa al instante y nunca bloquea las opciones.</li>
+   <li><b>Cursor</b>: un ▌ rojo que parpadea en <code>steps(1)</code>, al final de la narración y en el área de escritura (<code>caret-color</code>).</li>
+   <li><b>Barra</b>: cuando cambia un stat, la barra se llena en 10 saltos (<code>transition: width .7s steps(10)</code>), como un medidor de época.</li>
+  </ul>
+  <p>Todo se apaga con la clase <code>.quieto</code> en el contenedor, que se guarda en <code>localStorage</code>, y también con <code>prefers-reduced-motion</code>. El juego no tiene música ni sonido.</p>
+ </div>
+ <div><pre>// tipeo: un toque completa el texto
+function tipear(el, txt){
+  if (quieto()) { el.textContent = txt; return; }
+  let i = 0; el.textContent = '';
+  const t = setInterval(() => {
+    el.textContent = txt.slice(0, ++i);
+    if (i >= txt.length) clearInterval(t);
+  }, 22);
+  el.onclick = () => { clearInterval(t); el.textContent = txt; };
+}</pre></div>
+</div></section>
+
+<section class="band" id="pantallas"><div class="wrap">
+ <h2>Las 9 pantallas</h2>
+ <div class="pantallas muestra" id="pgrid"></div>
+ <h3 style="color:var(--luz);margin-top:28px">9 · Final exportable a 1080×1350</h3>
+ <div class="grid2">
+  <div class="cardwrap"><canvas id="card" width="1080" height="1350" aria-label="Tarjeta final de ejemplo"></canvas></div>
+  <div>
+   <p>La tarjeta se dibuja directo en un <code>&lt;canvas&gt;</code> de 1080×1350, con los mismos colores y fuentes. No hace falta capturar el HTML ni usar librerías.</p>
+   <pre>await document.fonts.ready;
+dibujarFinal(canvas.getContext('2d'), vida);
+canvas.toBlob(b =&gt; {
+  const f = new File([b], 'el-coplero.png', {type:'image/png'});
+  if (navigator.canShare?.({files:[f]})) navigator.share({files:[f]});
+  else { const a = document.createElement('a');
+    a.href = URL.createObjectURL(b); a.download = f.name; a.click(); }
+});</pre>
+   <p class="nota">En esta vista previa se muestra el canvas a escala. En el juego, el botón «Compartir» corre el código de arriba.</p>
+  </div>
+ </div>
+</div></section>
+
+<script>
+{
+/* ================= PALETA ================= */
+const C={ink:'#0c0a1a',mar:'#1b2a5c',azul:'#2f5fa8',cel:'#6fa3d8',pap:'#f2e6c8',pas:'#d9c49a',bla:'#fffaf0',mad:'#8a6a3f',
+ caf:'#4a2f1e',bro:'#c8a24a',luz:'#f5d76e',ver:'#1f7a4a',roj:'#b8322a',vin:'#7a1f45',piz:'#3d3d4a',gri:'#9a98a8'};
+const ROL=[['ink','Tinta','Texto, contornos, sombra dura · noche: fondo'],['mar','Marino','Fondo de pantalla · noche: fichas'],
+ ['azul','Azul','Barra de título, botón principal, stat neutra'],['cel','Celeste','Hover, renglones, cielo de día'],
+ ['pap','Papel','Fondo de fichas · noche: texto'],['pas','Papel viejo','Bisel oscuro, zonas secundarias'],
+ ['bla','Blanco','Bisel claro, texto sobre color'],['mad','Madera','Muebles, marcos de ventana'],
+ ['caf','Café','Boiserie, paredes oscuras'],['bro','Bronce','Molduras, placas, manuscrito'],
+ ['luz','Luz','Lámparas, foco, premio'],['ver','Verde','Sube un stat, veredicto bueno'],
+ ['roj','Rojo','Baja un stat, sello, catástrofe'],['vin','Vino','Vicio, siempre · noche: barra'],
+ ['piz','Pizarra','Texto secundario, siluetas'],['gri','Ceniza','Humo, deshabilitado (no para texto)']];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('#swatches').innerHTML=ROL.map(([k,n,r])=>`<div class="sw"><i style="background:${C[k]}"></i><div><b>${n}</b>${C[k]}<br><span style="color:var(--gri)">${r}</span></div></div>`).join('');
+const kit=$('#kit').textContent;
+$('#kitcss').textContent=kit.trim();
+$('#kitvars').textContent=kit.slice(kit.indexOf(':root'),kit.indexOf('/* Ventana')).trim();
+
+/* ================= ESCENAS ================= */
+let out=[];
+const R=(x,y,w,h,c,o)=>out.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"${o?` opacity="${o}"`:''}/>`);
+const T=(x,y,w,t,c,s=7)=>out.push(`<text x="${x}" y="${y}" font-family="VT323,monospace" font-size="${s}" fill="${c}" textLength="${w}" lengthAdjust="spacingAndGlyphs">${esc(t)}</text>`);
+function ventana(x,y,w,h,s,v){
+ R(x-2,y-2,w+4,h+4,C.mad);R(x,y,w,h,s.noche?C.ink:C.cel);
+ if(s.noche){R(x+3,y+3,1,1,C.pap);R(x+w-6,y+5,1,1,C.pap)}
+ if(v==='arbol'){R(x+2,y+h-12,w-4,10,C.ver);R(x+5,y+h-16,w-10,6,C.ver);R(x+w/2-1,y+h-3,2,3,C.caf)}
+ if(v==='pelado'){R(x+w/2-1,y+8,2,h-8,C.caf);R(x+w/2-6,y+10,6,1,C.caf);R(x+w/2,y+14,6,1,C.caf)}
+ if(v==='farol'){R(x+w-7,y+8,1,h-8,C.piz);R(x+w-9,y+5,5,3,C.luz);R(x+w-12,y+2,11,9,C.luz,.25)}
+ if(v==='neon'){R(x+2,y+7,w-4,8,C.ink);T(x+4,y+13,w-8,s.neon||'BAR',C.roj)}
+ R(x+(w>>1),y,1,h,C.mad);R(x,y+(h>>1),w,1,C.mad);R(x-3,y+h+2,w+6,2,C.caf);
+}
+function persona(x,p={}){
+ const y=p.mozo?36:45,cu=p.ropa||C.piz;
+ if(!p.abajo){R(x,y,4,4,C.pap);R(x,y,4,1,C.ink)}
+ if(p.sombrero){R(x-1,y-1,6,1,C.ink);R(x,y-3,4,2,C.ink)}
+ if(p.boina){R(x-1,y-1,6,1,C.ink);R(x+1,y-2,2,1,C.ink)}
+ if(p.anteojos)R(x,y+2,4,1,C.ink);
+ if(p.abajo){R(x,y+8,4,4,C.pap);R(x,y+8,4,1,C.ink);R(x-1,y+11,7,3,cu)}
+ if(p.mozo){R(x-1,y+4,6,22,C.ink);R(x,y+7,4,19,C.bla);R(x+1,y+4,2,1,C.roj);R(x,y+26,1,8,C.ink);R(x+3,y+26,1,8,C.ink);R(x+5,y+10,7,1,C.gri);R(x+8,y+8,2,2,C.bla);return}
+ if(!p.abajo)R(x-1,y+4,6,10,cu);
+ if(p.cig){R(x+4,y+3,2,1,C.bla);R(x+6,y+3,1,1,C.roj);R(x+6,y,1,1,C.gri,.8);R(x+5,y-2,1,1,C.gri,.6)}
+}
+function mesa(x,m,s){
+ const top={marmol:C.bla,formica:s.formica||C.roj,madera:C.mad}[s.mesa];
+ if(m.izq)persona(x-6,m.izq);
+ if(m.der)persona(x+16,m.der);
+ R(x-7,62,1,10,C.caf);R(x+22,62,1,10,C.caf);
+ R(x,58,16,2,top);R(x,60,16,1,s.mesa==='marmol'?C.gri:C.ink);R(x+7,61,2,9,C.ink);R(x+4,70,8,2,C.ink);
+ if(m.taza)R(x+11,56,2,2,C.bla);
+ if(m.papel)R(x+2,57,6,1,C.bla);
+ if(m.libros){R(x+2,55,6,1,C.roj);R(x+2,56,6,1,C.azul);R(x+3,54,5,1,C.luz)}
+ if(m.botella){R(x+10,51,2,7,C.ver);R(x+10,49,1,2,C.ver);R(x+5,55,2,3,C.cel,.7)}
+ if(m.maquina){R(x+3,54,10,4,C.piz);R(x+5,51,6,3,C.bla);R(x+4,57,8,1,C.ink)}
+ if(m.laptop){R(x+4,52,8,5,C.piz);R(x+5,53,6,3,C.cel);R(x+3,57,10,1,C.gri)}
+}
+function lampara(x,t,s){
+ const y0=s.techo==='vitral'?10:6;
+ if(t==='globo'){R(x,y0,1,10,C.ink);R(x-2,y0+10,5,4,C.luz);R(x-8,y0+6,17,12,C.luz,.16)}
+ if(t==='colgante'){R(x,y0,1,12,C.ink);R(x-3,y0+12,7,2,C.ver);R(x-1,y0+14,3,1,C.luz);R(x-9,y0+15,19,30,C.luz,.1)}
+ if(t==='tubo'){R(x-9,y0+2,19,2,C.bla);R(x-14,y0+4,29,10,C.cel,.12)}
+}
+function calle(s){
+ R(0,0,160,90,C.ink);R(130,8,4,4,C.pap);
+ [[0,22,26,C.mar],[26,14,22,C.piz],[48,26,30,C.mar],[78,10,24,C.piz],[102,20,30,C.mar],[132,16,28,C.piz]].forEach(([x,y,w,c],i)=>{
+  R(x,y,w,62-y,c);for(let yy=y+4;yy<56;yy+=7)for(let xx=x+3;xx<x+w-3;xx+=6)if((xx*7+yy*3+i)%5<2)R(xx,yy,3,4,C.luz);else R(xx,yy,3,4,C.ink,.5)});
+ R(0,62,160,6,C.piz);R(0,68,160,22,C.ink);
+ for(let x=10;x<160;x+=22)R(x,76,10,1,C.luz,.35);
+ [24,100].forEach(x=>{R(x,30,1,32,C.gri);R(x-2,28,5,2,C.luz);R(x-10,24,21,40,C.luz,.08);R(x-1,78,3,6,C.luz,.25)});
+ R(56,50,22,12,C.caf);R(54,48,26,2,C.roj);R(58,52,5,7,C.bla);R(64,52,5,7,C.bla);R(70,52,5,7,C.pas);R(58,53,5,1,C.ink);R(64,53,5,1,C.roj);
+ persona(40,{sombrero:1,ropa:C.ink});persona(120,{ropa:C.vin});persona(132,{anteojos:1,ropa:C.ink});
+}
+const SC={
+ tortoni:{n:'Café Tortoni · noche',d:'Avenida de Mayo. Boiserie, vitral emplomado, mármol, columnas y un mozo que te conoce desde 1958.',
+  noche:1,arriba:C.caf,abajo:C.caf,tex:'paneles',techo:'vitral',piso:'damero',col:[44,116],espejo:[[54,52]],ventanas:[[140,'farol']],lamp:['globo',[20,106,132]],mesa:'marmol',cartel:'TORTONI',
+  mesas:[[14,{izq:{sombrero:1},papel:1,taza:1}],[70,{izq:{ropa:C.vin},der:{anteojos:1,ropa:C.azul},taza:1}],[120,{der:{cig:1,ropa:C.ink},taza:1}]],mozo:100},
+ biela:{n:'La Biela · tarde',d:'Recoleta. Ventanales al gomero, piso de madera y autos de carrera en las paredes.',
+  arriba:C.pas,abajo:C.mad,tex:'paneles',piso:'madera',ventanas:[[10,'arbol'],[60,'arbol'],[110,'arbol']],lamp:['colgante',[40,90,140]],mesa:'madera',cartel:'LA BIELA',
+  mesas:[[18,{izq:{boina:1,ropa:C.ver},taza:1}],[86,{der:{anteojos:1},papel:1}]],mozo:60},
+ britanico:{n:'El Británico · madrugada',d:'Frente al Parque Lezama. Esquina abierta toda la noche, sillas de madera y gente que no se va.',
+  noche:1,arriba:C.ver,abajo:C.caf,piso:'calcarea',ventanas:[[8,'arbol'],[56,'farol']],lamp:['globo',[50,94]],mesa:'madera',cartel:'BRITÁNICO',
+  mesas:[[104,{izq:{cig:1,ropa:C.ink},botella:1}],[20,{der:{sombrero:1},papel:1}]]},
+ lapaz:{n:'Bar La Paz · noche',d:'Avenida Corrientes. Fórmica, tubos y libros apilados sobre las mesas: el bar de los que discuten.',
+  noche:1,arriba:C.mad,abajo:C.caf,tex:'ladrillo',piso:'calcarea',ventanas:[[12,'neon'],[64,'neon']],neon:'LIBROS',lamp:['tubo',[40,96]],mesa:'formica',cartel:'LA PAZ',
+  mesas:[[100,{izq:{anteojos:1,ropa:C.azul},der:{cig:1},libros:1}],[30,{der:{boina:1,ropa:C.vin},libros:1,taza:1}]]},
+ moderno:{n:'Bar Moderno · 1966',d:'Calle Florida, a una cuadra del instituto de arte. Paredes pop, polera, barba y happening.',
+  arriba:C.bla,abajo:C.ink,tex:'pop',piso:'damero',lamp:['colgante',[24,64,100]],mesa:'formica',formica:C.luz,cartel:'MODERNO',
+  mesas:[[16,{izq:{ropa:C.ink},der:{anteojos:1,ropa:C.roj},taza:1}],[110,{izq:{cig:1,ropa:C.ink},papel:1}]]},
+ editorial:{n:'Editorial Sudestada · mañana',d:'Oficina de corrección: estantes, máquinas de escribir y un ventilador que solo mueve el humo.',
+  arriba:C.pas,abajo:C.pas,piso:'madera',estantes:1,ventanas:[[120,'pelado']],lamp:['tubo',[40,90]],mesa:'formica',formica:C.gri,
+  mesas:[[20,{izq:{anteojos:1,ropa:C.azul},maquina:1}],[78,{der:{ropa:C.piz},maquina:1}]]},
+ calle:{n:'Avenida Corrientes · 1976',d:'Exterior nocturno: edificios, faroles y un quiosco de diarios. Sirve para cualquier evento histórico.',out:1},
+ crisis:{n:'Un bar cualquiera · 4 a.m.',d:'Escena de crisis: una sola mesa, una botella y el neón que se filtra.',
+  noche:1,arriba:C.piz,abajo:C.ink,piso:'madera',ventanas:[[112,'neon']],neon:'ABIERTO',lamp:['colgante',[60]],mesa:'formica',formica:C.piz,
+  mesas:[[50,{izq:{abajo:1,ropa:C.ink},botella:1}]]}
+};
+function escena(k){
+ const s=SC[k];out=[];
+ if(s.out){calle(s)}else{
+ R(0,0,160,72,s.arriba);R(0,46,160,26,s.abajo);R(0,45,160,1,C.bro);
+ if(s.tex==='paneles')for(let x=4;x<160;x+=16){R(x,49,11,20,C.ink,.25);R(x,49,11,1,C.bro,.6)}
+ if(s.tex==='ladrillo')for(let y=12;y<45;y+=4){R(0,y,160,1,C.caf);for(let x=(y%8?0:6);x<160;x+=12)R(x,y,1,4,C.caf)}
+ if(s.tex==='pop'){[[C.roj,10],[C.luz,46],[C.azul,82],[C.roj,118]].forEach(([c,x])=>{R(x,12,30,28,c);R(x+10,22,10,8,C.bla)})}
+ if(s.techo==='vitral'){R(0,0,160,10,C.ink);for(let x=1,i=0;x<160;x+=6,i++){R(x,2,5,6,[C.azul,C.luz,C.roj,C.ver][i%4])}}
+ else R(0,0,160,6,C.ink);
+ if(s.estantes)[16,28].forEach(y=>{R(6,y,90,1,C.caf);for(let x=8,i=0;x<94;x+=3,i++)R(x,y-8+(i%3),2,8-(i%3),[C.roj,C.azul,C.ver,C.caf,C.vin][i%5])});
+ (s.col||[]).forEach(x=>{R(x,10,8,62,C.pas);R(x+1,10,2,62,C.bla);R(x-2,12,12,3,C.bro);R(x-2,68,12,4,C.bro)});
+ (s.espejo||[]).forEach(([x,w])=>{R(x,16,w,26,C.bro);R(x+2,18,w-4,22,C.mar);R(x+6,20,3,2,C.luz,.7);R(x+30,20,3,2,C.luz,.7);R(x+4,34,w-8,6,C.caf,.6)});
+ (s.ventanas||[]).forEach(([x,v])=>ventana(x,14,s.ventanas.length>2?36:28,26,s,v));
+ if(s.cartel){const w=s.cartel.length*5+8,x=s.col?80-w/2:156-w;R(x,s.techo==='vitral'?12:8,w,9,C.bro);R(x+1,(s.techo==='vitral'?13:9),w-2,7,C.ink);T(x+4,(s.techo==='vitral'?19:15),w-8,s.cartel,C.luz)}
+ if(s.piso==='damero'){R(0,72,160,18,C.ink);for(let y=72,r=0;y<90;y+=4,r++)for(let x=(r%2)*6;x<160;x+=12)R(x,y,6,4,C.pap)}
+ if(s.piso==='madera'){R(0,72,160,18,C.mad);for(let y=75;y<90;y+=4)R(0,y,160,1,C.caf)}
+ if(s.piso==='calcarea'){R(0,72,160,18,C.pas);for(let y=72;y<90;y+=6)for(let x=(y%12)?0:6;x<160;x+=12){R(x+2,y+2,2,2,C.roj);R(x,y,1,1,C.ver)}}
+ (s.mesas||[]).forEach(([x,m])=>mesa(x,m,s));
+ if(s.mozo)persona(s.mozo,{mozo:1});
+ if(s.noche)R(0,0,160,90,C.mar,.3);
+ (s.lamp[1]).forEach(x=>lampara(x,s.lamp[0],s));
+ }
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90" shape-rendering="crispEdges" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(s.n)}">${out.join('')}</svg>`;
+}
+
+/* ================= RETRATOS ================= */
+const BASE=['','','','','.....FFFFFF','.....FFFFFF','.....FFFFFF','.....FFFFFF','.....FFFFFF','......FFFF','.......FF','....CCCCCCCC','...CCCCCCCCCC','..CCCCCCCCCCCC','..CCCCCCCCCCCC','..CCCCCCCCCCCC'];
+const CAPA={
+ corto:{3:'......KKKK',4:'.....KKKKKK'},
+ peinado:{3:'......KKKKK',4:'.....KKKKKK',5:'.....K'},
+ flequillo:{3:'......KKKK',4:'.....KKKKKK',5:'.....KKKKKK',6:'.....K....K'},
+ largo:{3:'......KKKK',4:'.....KKKKKK',5:'....KK....KK',6:'....K......K',7:'....K......K',8:'....K......K',9:'....KK....KK',10:'.....K....K'},
+ sombrero:{1:'.....KKKKKK',2:'.....KKKKKK',3:'.....RRRRRR',4:'...KKKKKKKKKK'},
+ boina:{2:'.......K',3:'.....KKKKKK',4:'....KKKKKKKK'},
+ anteojos:{6:'.....KKKKKK',7:'.....K.KK.K'},
+ bigote:{8:'......KKKK'},
+ barba:{8:'.....K....K',9:'......KKKK',10:'.......KK'},
+ cigarrillo:{9:'..........WWR',8:'.............G',7:'............G',6:'.............G',5:'............G'},
+ corbata:{11:'.......RR',12:'.......RR',13:'.......RR',14:'......RRRR'},
+ 'moño':{11:'......RRRR'},
+ collar:{11:'....W.W..W.W',12:'.....W.WW.W'},
+ polera:{10:'......CCCC',11:'....CCCCCCCC'}
+};
+const BG={1922:C.bro,1960:C.azul,1990:C.vin,2001:C.piz};
+function grilla(capas,ropa){
+ const g=Array.from({length:16},(_,y)=>Array.from({length:16},(_,x)=>({F:C.pap,C:ropa}[(BASE[y]||'')[x]]||null)));
+ capas.forEach(c=>Object.entries(CAPA[c]).forEach(([y,row])=>[...row].forEach((ch,x)=>{if(ch!=='.')g[y][x]={K:C.ink,R:C.roj,W:C.bla,G:C.gri,C:ropa}[ch]})));
+ return g;
+}
+function retrato(capas,era=1960,ropa=C.piz){
+ const g=grilla(capas,ropa);let r=`<rect width="16" height="16" fill="${BG[era]}"/>`;
+ g.forEach((row,y)=>row.forEach((c,x)=>{if(c)r+=`<rect x="${x}" y="${y}" width="1" height="1" fill="${c}"/>`}));
+ return `<svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`;
+}
+const AUT=[['Jorge Luis Borges',['peinado','corbata'],1960,C.piz],['Alfonsina Storni',['corto','collar'],1922,C.vin],['Roberto Arlt',['sombrero','corbata'],1922,C.caf],
+ ['Alejandra Pizarnik',['flequillo','cigarrillo'],1960,C.ink],['Julio Cortázar',['corto','barba','cigarrillo'],1960,C.ink],['Victoria Ocampo',['largo','collar'],1922,C.ver],
+ ['Rodolfo Walsh',['corto','anteojos','bigote'],1960,C.ink],['Vos, el jugador',['boina','anteojos','polera'],2001,C.vin]];
+$('#retgrid').innerHTML=AUT.map(([n,c,e,r])=>`<figure>${retrato(c,e,r)}<figcaption>${esc(n)}<small>${c.join(' + ')}</small></figcaption></figure>`).join('');
+
+/* ================= MÉTRICA (sílabas y rima) ================= */
+const VOC='aeiouáéíóúü',ACE='áéíóú';
+const norm=w=>w.toLowerCase().replace(/[^a-záéíóúüñ]/g,'');
+function nucleos(w){
+ w=norm(w);if(w.endsWith('y'))w=w.slice(0,-1)+'i';
+ const g=[];let p=null;
+ for(let i=0;i<w.length;i++){const c=w[i];
+  if(!VOC.includes(c)){p=null;continue}
+  if(c==='u'&&i&&'qg'.includes(w[i-1])&&'eiéí'.includes(w[i+1]||''))continue;
+  const fuerte='aeoáéóíú'.includes(c);
+  if(p&&!(p.f&&fuerte)){if(fuerte&&!p.f)p.k=i;p.f=p.f||fuerte;p.a=p.a||ACE.includes(c);continue}
+  p={f:fuerte,a:ACE.includes(c),k:i};g.push(p)}
+ return{w,g};
+}
+function tonica(w){const{w:n,g}=nucleos(w);let i=g.findIndex(x=>x.a);if(i<0)i=g.length<2?g.length-1:(/[aeiouns]$/.test(n)?g.length-2:g.length-1);return{n,g,i}}
+function metrica(verso){
+ const ws=verso.split(/\s+/).map(norm).filter(Boolean);if(!ws.length)return{m:0,ws};
+ let m=0;ws.forEach(w=>m+=nucleos(w).g.length);
+ for(let i=0;i<ws.length-1;i++){if(/[aeiouáéíóúy]$/.test(ws[i])&&/^h?[aeiouáéíóú]/.test(ws[i+1]))m--}
+ const t=tonica(ws[ws.length-1]);const d=t.g.length-1-t.i;m+=d===0?1:d>=2?-1:0;
+ return{m,ws,fin:t};
+}
+const sinTilde=s=>s.normalize('NFD').replace(/́/g,'').normalize('NFC');
+function rimaDe(w){const t=tonica(w);if(!t.g.length)return'';return sinTilde(t.n.slice(t.g[t.i].k))}
+function rima(a,b){const x=rimaDe(a),y=rimaDe(b);if(!x||!y)return'no';if(x===y)return'consonante';
+ const v=s=>s.replace(/[^aeiou]/g,'').replace(/([aeo])[iu]|[iu]([aeo])/g,'$1$2');return v(x)===v(y)?'asonante':'no'}
+
+/* ================= ESTADO DE LA MAQUETA ================= */
+const S={seud:'Lito Varela',anio:1976,edad:34,libros:3,premios:1,man:42,
+ st:{Talento:58,Fama:31,Prestigio:44,Plata:12,Salud:55,'Ánimo':22,Vicio:67,Contactos:40}};
+const CORTO={Talento:'Tal',Fama:'Fam',Prestigio:'Pre',Plata:'Pla',Salud:'Sal','Ánimo':'Áni',Vicio:'Vic',Contactos:'Con'};
+let pant='portada',ev='normal',tipoDes='copla',ult=null,nota='';
+const P=$('#pant'),H=$('#hud'),J=$('#juego');
+let quieto=false;try{quieto=localStorage.getItem('coplero-anim')==='no'}catch(e){}
+function hud(){
+ H.hidden=pant==='portada';
+ if(!H.dataset.ok){H.dataset.ok=1;H.innerHTML=`<div class="hud-1"><b>${esc(S.seud)}</b><span id="h-a"></span><span id="h-e"></span><span id="h-l"></span><span id="h-p"></span><button class="plg" id="h-t" aria-expanded="true">Stats ▴</button></div>
+  <div class="stats">${Object.keys(S.st).map(k=>`<div class="stat${k==='Vicio'?' inv':''}" data-k="${k}" title="${k}"><span class="r"><span class="l"><span class="lg">${k}</span><span class="sh">${CORTO[k]}</span></span><span class="n"></span></span><span class="bar"><span class="fill"></span></span></div>`).join('')}</div>
+  <div class="hud-2"><div class="stat man" id="h-m"><span class="r"><span>Manuscrito</span><span class="n"></span></span><span class="bar"><span class="fill"></span></span></div>
+  <div><span class="r" style="display:flex;justify-content:space-between"><span>Vida</span><span>20 · 80</span></span><div class="vida"><i id="h-v"></i></div></div></div>`;
+  $('#h-t').onclick=()=>{const c=H.classList.toggle('cerrado');$('#h-t').textContent=c?'Stats ▾':'Stats ▴';$('#h-t').setAttribute('aria-expanded',!c)}}
+ $('#h-a').textContent=S.anio;$('#h-e').textContent=S.edad+' años';$('#h-l').textContent='Libros '+S.libros;$('#h-p').textContent='Premios '+S.premios;
+ H.querySelectorAll('.stats .stat').forEach(el=>{const v=S.st[el.dataset.k];el.style.setProperty('--v',v);el.querySelector('.n').textContent=v;el.classList.toggle('bajo',el.dataset.k!=='Vicio'&&v<25)});
+ const m=$('#h-m');m.style.setProperty('--v',S.man);m.querySelector('.n').textContent=S.man+'/100';
+ $('#h-v').style.setProperty('--p',(S.edad-20)/60*100);
+}
+function aplicar(fx){fx.forEach(([k,d])=>{if(k==='Manuscrito')S.man=Math.max(0,Math.min(100,S.man+d));else S.st[k]=Math.max(0,Math.min(100,S.st[k]+d))});hud()}
+const chip=([k,d])=>`<span class="chip${k==='Vicio'?' vicio':d<0?' menos':''}">${d<0?'▼ −':'▲ +'}${Math.abs(d)} ${esc(k)}</span>`;
+function tipear(el){const txt=el.dataset.t;if(quieto){el.textContent=txt;return}let i=0;el.textContent='';
+ const t=setInterval(()=>{el.textContent=txt.slice(0,++i);if(i>=txt.length)clearInterval(t)},22);el.onclick=()=>{clearInterval(t);el.textContent=txt}}
+
+const EV={
+ normal:{tit:'Evento · Febrero de 1976',esc:'editorial',txt:'Editorial Sudestada te ofrece publicar tu poemario. El contrato tiene catorce páginas y ninguna habla de plata.',
+  op:[['Firmar sin leer',[['Fama',2],['Plata',-1]]],['Pedir un adelanto con voz firme',[['Plata',3],['Contactos',-1]]],['Romper el contrato con dramatismo',[['Prestigio',2],['Fama',-2]]]]},
+ historico:{tit:'Evento · 24 de marzo de 1976',esc:'calle',sello:'Historia argentina · 1976',txt:'Amanece con marchas militares en la radio. Cierran la revista donde publicabas. Un amigo te deja un pasaje a Caracas y una valija sin manija.',
+  op:[['Exiliarte en Caracas',[['Ánimo',-3],['Contactos',2]]],['Quedarte y escribir en clave',[['Talento',2],['Salud',-2]]],['Enterrar los borradores en el patio',[['Manuscrito',-10],['Ánimo',-2]]]]},
+ encuentro:{tit:'Encuentro · Calle Maipú',retr:['peinado','corbata'],quien:'Jorge Luis Borges',cargo:'Escritor · 1899–1986',txt:'Borges acepta escuchar un poema tuyo. Lo oye entero, en silencio, y dice: «Sobra un adjetivo.» No dice cuál.',
+  op:[['Preguntarle cuál',[['Talento',2],['Ánimo',-1]]],['Tachar uno al azar',[['Talento',1]]],['Decir que estaba a propósito',[['Prestigio',-2],['Fama',1]]],['Invitarlo a un café',[['Contactos',3],['Plata',-1]]]]},
+ crisis:{tit:'Crisis · Ánimo por el piso',esc:'crisis',alarma:1,txt:'Hace tres semanas que no escribís una línea. El mozo ya te sirve la ginebra sin que la pidas.',
+  op:[['Pedir otra',[['Vicio',4],['Salud',-3]]],['Irte a las sierras',[['Ánimo',4],['Plata',-3]]],['Llamar a tu hermana',[['Ánimo',3]]]]}
+};
+const ACC=[['Escribir','Encerrarte con la máquina. El manuscrito avanza; el ánimo, no siempre.','desafio-frase'],
+ ['Salir de bares','Contactos, anécdotas y una cuenta que no vas a pagar.','bares'],
+ ['Trabajar','Corrector en un diario. Plata segura, alma en préstamo.'],['Viajar','París, Madrid o México. Volvés con acento y sin ahorros.'],
+ ['Dar un taller','Seis alumnos: cuatro quieren ser vos y dos te odian.'],['Presentarte a un premio','Tres copias anilladas y un jurado que no lee.','desafio-copla'],
+ ['Dejar el alcohol','Baja el vicio. Bajan también las invitaciones.'],['Irte a las sierras','Córdoba, aire puro y un silencio que da miedo.']];
+const BARES=[['tortoni','Café Tortoni','Avenida de Mayo. Mármol, vitral y fantasmas ilustres. Prestigio alto, café caro.'],
+ ['lapaz','Bar La Paz','Corrientes y Montevideo. Militancia, ajedrez y discusiones hasta las cinco.'],
+ ['britanico','El Británico','Frente al Parque Lezama. Abierto siempre. Vicio garantizado.']];
+const DES={copla:{tit:'Desafío · Completá la copla',cons:'En el Tortoni, un payador jubilado te tira tres versos y espera el cuarto. Octosílabo, y que rime con el segundo.',
+  versos:['Me pagaron con un vale','por un soneto inmortal;','el editor dijo: «Vale,'],ej:'pero se vende muy mal».'},
+ frase:{tit:'Desafío · La primera frase',cons:'Escribí la primera frase de tu novela. Entre 8 y 30 palabras. El jurado deja de leer en la segunda.',ej:'El día que murió mi padre, el colectivo 60 pasó a horario por primera vez en cuarenta años, y nadie me lo quiso creer.'}};
+
+const vistas={
+ portada:()=>`<div class="portada"><div class="ilu">${escena('tortoni')}</div><div class="win"><div class="win-t">Archivo de las Letras</div><div class="win-b">
+  <div class="titulo">El Coplero</div><p style="margin:0 auto;max-width:30ch">Una vida literaria en Buenos Aires, de los 20 a los 80 años.</p>
+  <div class="opts"><button class="btn prim" data-go="evento">Continuar · Lito Varela, 1976</button><button class="btn" data-go="evento" style="justify-content:center">Empezar una vida nueva</button></div></div></div></div>`,
+ evento:()=>{const e=EV[ev];return `<div class="tabs" role="group" aria-label="Variante de evento">${['normal','historico','encuentro','crisis'].map(k=>`<button data-ev="${k}" aria-pressed="${k===ev}">${{normal:'Normal',historico:'Histórico',encuentro:'Encuentro',crisis:'Crisis'}[k]}</button>`).join('')}</div>
+  ${nota}<div class="${e.alarma?'alarma':''}"><div class="win"><div class="win-t">${esc(e.tit)}</div>
+  ${e.retr?`<div class="retr">${retrato(e.retr,1960,C.piz)}<div class="who">${esc(e.quien)}<small>${esc(e.cargo)}</small></div></div>`:`<div class="ilu">${escena(e.esc)}${e.sello?`<span class="sello">${esc(e.sello)}</span>`:''}</div>`}
+  <div class="win-b"><p class="narr cursor" data-t="${esc(e.txt)}"></p></div></div></div>
+  <div class="opts">${e.op.map((o,i)=>`<button class="btn" data-op="${i}"><span class="k">${'ABCD'[i]}</span><span>${esc(o[0])}<small>${o[1].map(([k,d])=>(d>0?'+':'−')+Math.abs(d)+' '+k).join(' · ')}</small></span></button>`).join('')}</div>`},
+ acciones:()=>`${nota}<div class="win"><div class="win-t">Marzo de 1976 · te quedan 3 meses</div><div class="win-b"><h2 style="font-size:26px;color:var(--tinta);text-shadow:none;margin:0">¿Qué hacés con este tiempo?</h2></div></div>
+  <div class="opts acc">${ACC.map((a,i)=>`<button class="btn" data-acc="${i}"><span class="k">${i+1}</span><span><b>${a[0]}</b><small>${a[1]}</small></span></button>`).join('')}</div>`,
+ bares:()=>`<div class="win"><div class="win-t">Salir de bares</div><div class="win-b"><h2 style="font-size:26px;color:var(--tinta);text-shadow:none;margin:0">¿Adónde vas esta noche?</h2></div></div>
+  <div class="bares">${BARES.map(([k,n,d])=>`<button class="btn bar-c" data-bar="${k}"><div class="ilu">${escena(k)}</div><div class="tx-c"><b>${n}</b><small>${d}</small></div></button>`).join('')}</div>`,
+ desafio:()=>{const d=DES[tipoDes];return `<div class="tabs" role="group" aria-label="Tipo de desafío"><button data-des="copla" aria-pressed="${tipoDes==='copla'}">Completar copla</button><button data-des="frase" aria-pressed="${tipoDes==='frase'}">Primera frase</button></div>
+  <div class="win"><div class="win-t">${d.tit}</div><div class="win-b"><p style="margin:0">${d.cons}</p>
+  ${d.versos?`<ol class="poema">${d.versos.map(v=>`<li>${esc(v)}</li>`).join('')}<li style="color:var(--tenue)">…</li></ol>`:''}
+  <label for="tx" style="display:block;font:19px/1 var(--f-ui);margin:14px 0 6px">${d.versos?'Verso 4':'Tu primera frase'}</label>
+  <textarea class="tx" id="tx" ${d.versos?'style="min-height:100px"':''}>${esc(d.ej)}</textarea>
+  <div class="cont" id="cont" aria-live="polite"></div>
+  <div class="fila"><button class="btn" id="blanco" style="justify-content:center">Me quedo en blanco</button><button class="btn prim" id="entregar">Entregar</button></div></div></div>`},
+ resultado:()=>{const r=ult||corregir(DES[tipoDes].ej);return `<div class="win"><div class="win-t">Resultado · ${esc(DES[r.tipo].tit.split('· ')[1])}</div><div class="win-b">
+  <blockquote>${r.cita?esc(r.cita):'(Página en blanco.)'}</blockquote>
+  <div class="res-top"><span class="score" style="--sc:${r.col}">${r.p}</span><span class="sello" style="color:${r.col};border-color:${r.col}">${r.ver}</span></div>
+  <p class="medio"><b>${esc(r.medio[0])}:</b> <i>«${esc(r.medio[1])}»</i></p>
+  <ul class="notas">${r.notas.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>
+  <div class="chips">${r.fx.map(chip).join('')}</div>
+  <button class="btn prim" id="seguir">Seguir</button></div></div>`}
+};
+
+function contador(){
+ const t=$('#tx').value,c=$('#cont');
+ const pal=t.trim()?t.trim().split(/\s+/).length:0;
+ if(tipoDes==='copla'){const v=t.split('\n').find(l=>l.trim())||'';const m=metrica(v).m;const ri=v.trim()?rima(v.trim().split(/\s+/).pop(),'inmortal'):'no';
+  c.innerHTML=`<span>Palabras ${pal}</span><span class="${m===8?'ok':'no'}">Sílabas ${m}/8</span><span class="${ri!=='no'?'ok':'no'}">Rima con «inmortal»: ${ri==='no'?'no rima':ri}</span>`}
+ else c.innerHTML=`<span class="${pal>=8&&pal<=30?'ok':'no'}">Palabras ${pal} (8–30)</span><span>Comas ${(t.match(/,/g)||[]).length}</span>`;
+}
+const MEDIOS={alto:[['Según la revista Sur','Un verso que Buenos Aires no merecía.'],['Según La Opinión','Por fin alguien que escribe como si le debieran plata.']],
+ medio:[['Según el suplemento cultural','Correcto, como un traje de confirmación.'],['Según el mozo del Tortoni','Lindo. ¿Le traigo la cuenta?']],
+ bajo:[['Según una crítica en Primera Plana','Hay silencios más elocuentes. Este no es uno.'],['Según tu tía','Vos sabés que yo te quiero.']]};
+function corregir(t){
+ t=t.trim();const n=[];let p;
+ if(!t){p=4;n.push('Entregaste la hoja en blanco. Algunos lo llaman vanguardia; el jurado, no.')}
+ else if(tipoDes==='copla'){const v=t.split('\n').find(l=>l.trim());const me=metrica(v),ri=rima(me.ws[me.ws.length-1]||'','inmortal');
+  p=me.m===8?55:Math.abs(me.m-8)===1?35:Math.abs(me.m-8)===2?18:5;
+  const d=me.fin?me.fin.g.length-1-me.fin.i:1;
+  n.push(`Verso 4: ${me.m} sílabas métricas${d===0?' (final agudo: +1)':d>=2?' (final esdrújulo: −1)':''}. ${me.m===8?'Octosílabo justo.':'La copla pide 8.'}`);
+  p+=ri==='consonante'?30:ri==='asonante'?20:0;
+  n.push(ri==='no'?'No rima con «inmortal». El payador frunce el ceño.':`Rima ${ri} con «inmortal».`);
+  const usadas=new Set(DES.copla.versos.join(' ').split(/\s+/).map(norm));const rep=me.ws.filter(w=>w.length>3&&usadas.has(w));
+  if(!rep.length){p+=12;n.push('No repetís palabras de los versos anteriores.')}else n.push(`Repetís «${rep[0]}». Se nota.`);
+  if(/[»"]/.test(t)){p+=3;n.push('Cerraste las comillas del editor. Detalle de oficio.')}}
+ else{const ws=t.split(/\s+/),u=new Set(ws.map(norm)).size;p=ws.length>=8&&ws.length<=30?50:25;
+  n.push(`${ws.length} palabras${ws.length>30?': el jurado se durmió en la 31.':ws.length<8?': demasiado corta para una novela, larga para un tuit.':'.'}`);
+  const com=(t.match(/,/g)||[]).length;if(com>=1&&com<=3){p+=10;n.push('Buen uso de comas: la frase respira.')}
+  if(/[.!?…]$/.test(t))p+=5;p+=Math.round(u/ws.length*20);
+  if(/colectivo|subte|mate|corrientes|río|café|barrio|tango|60/i.test(t)){p+=12;n.push('Tiene ciudad: un objeto porteño concreto.')}
+  if(/había una vez|era una noche oscura|desde siempre/i.test(t)){p-=30;n.push('Arranque de manual. El jurado lo vio mil veces.')}}
+ p=Math.max(0,Math.min(100,p));
+ const [ver,col,tier]=p>=90?['Obra maestra',C.ver,'alto']:p>=75?['Notable',C.ver,'alto']:p>=55?['Correcto',C.azul,'medio']:p>=35?['Flojo',C.bro,'bajo']:['Catástrofe',C.roj,'bajo'];
+ const medio=MEDIOS[tier][p%2];
+ const fx=p>=75?[['Talento',3],['Prestigio',2],['Vicio',1],['Manuscrito',8]]:p>=55?[['Talento',1],['Ánimo',1],['Manuscrito',4]]:p>=35?[['Ánimo',-2]]:[['Ánimo',-4],['Vicio',2]];
+ return{tipo:tipoDes,cita:tipoDes==='copla'&&t?DES.copla.versos.join('\n')+'\n'+t:t,p,ver,col,medio,notas:n,fx};
+}
+
+function ir(v){pant=v;hud();P.innerHTML=vistas[v]();nota='';
+ document.querySelectorAll('#ctrl [data-go]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.go===v));
+ const n=P.querySelector('.narr');if(n)tipear(n);
+ if(v==='desafio'){contador();$('#tx').oninput=contador}
+}
+J.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!J.contains(b))return;
+ if(b.dataset.go)ir(b.dataset.go);
+ else if(b.dataset.ev){ev=b.dataset.ev;ir('evento')}
+ else if(b.dataset.op){const o=EV[ev].op[+b.dataset.op];aplicar(o[1]);nota=`<div class="toast">Elegiste: ${esc(o[0])}. ${o[1].map(([k,d])=>(d>0?'+':'−')+Math.abs(d)+' '+k).join(', ')}.</div>`;ir('acciones')}
+ else if(b.dataset.acc){const a=ACC[+b.dataset.acc];if(a[2]==='bares')ir('bares');else if(a[2]){tipoDes=a[2].split('-')[1];ir('desafio')}else{nota=`<div class="toast">«${esc(a[0])}» no está armada en la maqueta: volvés al evento.</div>`;ev='crisis';ir('evento')}}
+ else if(b.dataset.bar){tipoDes='copla';ir('desafio')}
+ else if(b.dataset.des){tipoDes=b.dataset.des;ir('desafio')}
+ else if(b.id==='blanco'){ult=corregir('');ir('resultado')}
+ else if(b.id==='entregar'){ult=corregir($('#tx').value);ir('resultado')}
+ else if(b.id==='seguir'){aplicar((ult||corregir(DES[tipoDes].ej)).fx);ult=null;S.edad++;S.anio++;ev='normal';ir('evento')}
+});
+document.querySelectorAll('#ctrl [data-go]').forEach(b=>b.onclick=()=>{if(b.dataset.go==='resultado'&&!ult)ult=corregir(DES[tipoDes].ej);ir(b.dataset.go)});
+$('#t-noche').onclick=e=>{const on=J.classList.toggle('noche');e.target.setAttribute('aria-pressed',on)};
+const setAnim=()=>{J.classList.toggle('quieto',quieto);$('#t-anim').textContent='Animación: '+(quieto?'no':'sí');$('#t-anim').setAttribute('aria-pressed',!quieto)};
+$('#t-anim').onclick=()=>{quieto=!quieto;try{localStorage.setItem('coplero-anim',quieto?'no':'si')}catch(e){}setAnim()};
+setAnim();ir('portada');
+
+/* guía: variaciones de escena */
+let actual='tortoni';
+function verEsc(k){actual=k;$('#esc-ilu').innerHTML=escena(k);$('#esc-tit').textContent=SC[k].n;$('#esc-txt').textContent=SC[k].d;
+ document.querySelectorAll('#vars button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))}
+$('#vars').innerHTML=Object.keys(SC).map(k=>`<button data-k="${k}">${esc(SC[k].n.split(' · ')[0])}</button>`).join('');
+$('#vars').onclick=e=>{const b=e.target.closest('button');if(b)verEsc(b.dataset.k)};verEsc('tortoni');
+function copiar(btn,txt){navigator.clipboard.writeText(txt).then(()=>{const o=btn.textContent;btn.textContent='Copiado';setTimeout(()=>btn.textContent=o,1400)}).catch(()=>{btn.textContent='No se pudo copiar'})}
+$('#copysvg').onclick=e=>copiar(e.target,escena(actual));
+document.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>copiar(b,$('#'+b.dataset.copy).textContent));
+
+/* guía: pantallas */
+const PANT=[['1 · Portada','La foto del Tortoni de noche ocupa toda la pantalla, con una ficha centrada encima: título en Pixelify con sombra doble (tinta y rojo) y dos botones. «Continuar» es el principal y muestra el seudónimo y el año guardados.'],
+ ['2 · Creación de personaje','Una ficha por paso, con «Paso 2 de 5» en la barra de título. Cada paso es una grilla de botones de opción con una línea de descripción. En la época, cada botón lleva una miniatura de escena (calle 1922, Moderno 1966, La Paz, laptop 2001). Al final se arma el retrato con dos rasgos, y el nombre y el seudónimo se escriben en renglones de máquina.'],
+ ['3 · Barra de estado','Una ficha fija arriba con el seudónimo, el año, la edad, los libros y los premios. Debajo, 8 barras de 10 segmentos (en el celular, 4×2 con etiquetas cortas), el manuscrito en bronce y la vida como una regla de 20 a 80 con aguja roja. En el celular se puede plegar.'],
+ ['4 · Evento','La ficha lleva foto (escena) o retrato, y debajo la narración tipeada. Las opciones van con letra A–D y una línea con sus efectos. El histórico agrega el sello sobre la foto. La crisis pinta la barra de título de rojo y usa la escena del bar a las 4 a.m.'],
+ ['5 · ¿Qué hacés con este tiempo?','Una grilla de 8 botones numerados del 1 al 8, cada uno con título en negrita y una línea en pizarra. En el celular, una columna; en escritorio, dos.'],
+ ['6 · Elegir bar','Tres tarjetas-botón, cada una con su escena de 16:9, el nombre en Pixelify y la descripción. Se apilan en el celular.'],
+ ['7 · Desafío','La consigna, el poema numerado si hay que completarlo y el área de texto con renglones celestes y cursor rojo. Debajo, el contador en vivo (palabras, sílabas métricas, rima) en verde o rojo, y los botones «Me quedo en blanco» y «Entregar».'],
+ ['8 · Resultado','El texto citado con filete de bronce, el puntaje gigante con sombra del color del veredicto y el sello del veredicto. Después, la frase del medio en itálica, las notas de corrección, los chips y «Seguir».'],
+ ['9 · Final','Un legajo cerrado: fechas, seudónimo gigante, sello del legado, epitafio, obituario, stats, obra, antología y cronología en fichas plegables, y los botones Compartir y Descargar imagen. La tarjeta para redes se ve al lado.']];
+$('#pgrid').innerHTML=PANT.map(([t,d])=>`<div class="win" style="margin:0"><div class="win-t">${t}</div><div class="win-b"><p>${d}</p></div></div>`).join('');
+
+/* guía: tarjeta final en canvas */
+async function tarjeta(){
+ const cv=$('#card'),x=cv.getContext('2d');
+ try{await Promise.all(['700 80px "Pixelify Sans"','40px VT323','30px "Courier Prime"','italic 30px "Courier Prime"'].map(f=>document.fonts.load(f)))}catch(e){}
+ const box=(a,b,w,h,c)=>{x.fillStyle=c;x.fillRect(a,b,w,h)};
+ box(0,0,1080,1350,C.mar);x.fillStyle='#ffffff12';for(let i=0;i<1080;i+=8)for(let j=0;j<1350;j+=8)x.fillRect(i,j,2,2);
+ box(76,76,944,1214,C.ink);box(60,60,944,1214,C.ink);box(66,66,932,1202,C.pap);
+ box(66,66,932,70,C.azul);x.fillStyle=C.bla;x.font='42px VT323';x.fillText('Archivo de las Letras · Legajo cerrado',92,114);
+ box(92,166,216,216,C.ink);const g=grilla(['boina','anteojos','polera'],C.vin);box(100,174,200,200,C.vin);
+ g.forEach((r,yy)=>r.forEach((c,xx)=>{if(c){x.fillStyle=c;x.fillRect(100+xx*12.5,174+yy*12.5,13,13)}}));
+ x.fillStyle=C.piz;x.font='46px VT323';x.fillText('1942 — 2019',340,206);
+ x.fillStyle=C.ink;x.font='700 84px "Pixelify Sans"';x.fillText('Lito',340,290);x.fillText('Varela',340,370);
+ x.fillStyle=C.piz;x.font='28px "Courier Prime"';x.fillText('(Ángel Luis Varela, Lanús)',92,420);
+ x.save();x.translate(560,480);x.rotate(-.06);x.strokeStyle=C.roj;x.lineWidth=6;x.strokeRect(-230,-50,460,92);x.lineWidth=3;x.strokeRect(-218,-38,436,68);
+ x.fillStyle=C.roj;x.font='60px VT323';x.textAlign='center';x.fillText('Escritor de culto',0,12);x.restore();x.textAlign='left';
+ const wrap=(t,a,b,w,lh)=>{let l='';t.split(' ').forEach(p=>{if(x.measureText(l+p).width>w&&l){x.fillText(l,a,b);b+=lh;l=''}l+=p+' '});x.fillText(l,a,b);return b+lh};
+ x.fillStyle=C.ink;x.font='italic 34px "Courier Prime"';let y=wrap('«Debía tres sonetos y un café. Pagó los sonetos.»',92,575,880,46);
+ x.font='27px "Courier Prime"';x.fillStyle=C.piz;y=wrap('Publicó seis libros, ganó el Municipal y lo detestó. Fue corrector, exiliado en Caracas y habitué de La Paz. Lo leen hoy más que nunca, que es decir: poco.',92,y+14,880,38);
+ box(92,y+8,880,4,C.ink);y+=56;
+ const st=[['Talento',81],['Fama',38],['Prestigio',72],['Plata',9],['Salud',30],['Ánimo',41],['Vicio',88],['Contactos',64]];
+ st.forEach(([k,v],i)=>{const cx=92+(i%2)*450,cy=y+Math.floor(i/2)*52;x.fillStyle=C.ink;x.font='34px VT323';x.fillText(k+' '+v,cx,cy);
+  box(cx,cy+10,400,20,C.ink);box(cx+3,cy+13,394,14,C.pap);box(cx+3,cy+13,394*v/100,14,k==='Vicio'?C.vin:v<25?C.roj:C.azul);
+  for(let s=1;s<10;s++)box(cx+3+s*39.4-2,cy+13,3,14,C.pap)});
+ y+=4*52+16;x.fillStyle=C.ink;x.font='700 34px "Pixelify Sans"';x.fillText('Obra',92,y);x.font='26px "Courier Prime"';
+ wrap('El vale inmortal (1971) · Sierras sin señal (1983) · Ginebra para dos (2001)',92,y+40,880,36);
+ box(66,1206,932,62,C.ink);x.fillStyle=C.luz;x.font='38px VT323';x.fillText('El Coplero · ¿qué vida literaria te tocó?',92,1248);
+}
+tarjeta();
+}
+</script>
+</body>
+</html>
