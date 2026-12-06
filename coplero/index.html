@@ -43,6 +43,13 @@
 
   .tarjeta { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 10px; padding: 20px; margin-top: 14px; }
   .tarjeta.historia { border-left: 4px solid var(--acento); }
+  .tarjeta.arco { border-left: 4px dashed var(--acento); }
+  .finales { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+  .finales li { font-size: .78rem; border: 1px solid var(--borde); border-radius: 99px; padding: 2px 10px; }
+  .finales li.visto { border-color: var(--acento); color: var(--acento); }
+  .finales li.oculto { color: var(--tenue); }
+  .portada-finales { margin: 24px auto 0; max-width: 480px; }
+  .portada-finales .finales { justify-content: center; }
   .texto { font-size: 1.12rem; margin: 0 0 1rem; }
 
   .opciones { display: flex; flex-direction: column; gap: 10px; }
@@ -124,6 +131,7 @@
 <script src="js/datos.js"></script>
 <script src="js/desafios.js"></script>
 <script src="js/eventos.js"></script>
+<script src="js/arcos.js"></script>
 <script src="js/motor.js"></script>
 </body>
 </html>
