@@ -1,0 +1,760 @@
+{
+ "id": "gid://shopify/Product/8495833022509",
+ "handle": "hair-would-only-slow-me-down",
+ "title": "Hair Would Only Slow Me Down T-Shirt",
+ "featuredMedia": {
+  "id": "gid://shopify/MediaImage/47120611344429"
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/10643646480429",
+   "name": "Color",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/7646353391661",
+     "name": "White"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/7646353096749",
+     "name": "Military Green"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/13322606772269",
+     "name": "Charcoal"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/7646353162285",
+     "name": "Navy"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/7646353031213",
+     "name": "Black"
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/ProductOption/10643646513197",
+   "name": "Size",
+   "position": 2,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/7646353424429",
+     "name": "S"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/7646353227821",
+     "name": "M"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/7646353260589",
+     "name": "L"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/7646353293357",
+     "name": "XL"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/7646353326125",
+     "name": "2XL"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/7646353358893",
+     "name": "3XL"
+    }
+   ]
+  }
+ ],
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/47120611344429",
+    "alt": "Hair Would Only Slow Me Down T-Shirt - Military Green",
+    "mediaContentType": "IMAGE",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0751/0651/7037/files/Hair_Would_Only_Slow_Me_Down_-_Military_Green.jpg?v=1797008980"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/47120611803181",
+    "alt": "Hair Would Only Slow Me Down T-Shirt - Charcoal",
+    "mediaContentType": "IMAGE",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0751/0651/7037/files/Hair_Would_Only_Slow_Me_Down_-_Charcoal.jpg?v=1797008988"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/47120612524077",
+    "alt": "Hair Would Only Slow Me Down T-Shirt - Navy",
+    "mediaContentType": "IMAGE",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0751/0651/7037/files/Hair_Would_Only_Slow_Me_Down_-_Navy.jpg?v=1797008995"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/47120612982829",
+    "alt": "Hair Would Only Slow Me Down T-Shirt - Black",
+    "mediaContentType": "IMAGE",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0751/0651/7037/files/Hair_Would_Only_Slow_Me_Down_-_Black.jpg?v=1797009003"
+    }
+   }
+  ]
+ },
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/44939907792941",
+    "title": "White / S",
+    "position": 1,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "White"
+     },
+     {
+      "name": "Size",
+      "value": "S"
+     }
+    ],
+    "media": {
+     "nodes": []
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939907989549",
+    "title": "White / M",
+    "position": 2,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "White"
+     },
+     {
+      "name": "Size",
+      "value": "M"
+     }
+    ],
+    "media": {
+     "nodes": []
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908186157",
+    "title": "White / L",
+    "position": 3,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "White"
+     },
+     {
+      "name": "Size",
+      "value": "L"
+     }
+    ],
+    "media": {
+     "nodes": []
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908382765",
+    "title": "White / XL",
+    "position": 4,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "White"
+     },
+     {
+      "name": "Size",
+      "value": "XL"
+     }
+    ],
+    "media": {
+     "nodes": []
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908579373",
+    "title": "White / 2XL",
+    "position": 5,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "White"
+     },
+     {
+      "name": "Size",
+      "value": "2XL"
+     }
+    ],
+    "media": {
+     "nodes": []
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939907858477",
+    "title": "Military Green / S",
+    "position": 6,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Military Green"
+     },
+     {
+      "name": "Size",
+      "value": "S"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120611344429"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908055085",
+    "title": "Military Green / M",
+    "position": 7,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Military Green"
+     },
+     {
+      "name": "Size",
+      "value": "M"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120611344429"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908251693",
+    "title": "Military Green / L",
+    "position": 8,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Military Green"
+     },
+     {
+      "name": "Size",
+      "value": "L"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120611344429"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908448301",
+    "title": "Military Green / XL",
+    "position": 9,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Military Green"
+     },
+     {
+      "name": "Size",
+      "value": "XL"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120611344429"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908644909",
+    "title": "Military Green / 2XL",
+    "position": 10,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Military Green"
+     },
+     {
+      "name": "Size",
+      "value": "2XL"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120611344429"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908743213",
+    "title": "Military Green / 3XL",
+    "position": 11,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Military Green"
+     },
+     {
+      "name": "Size",
+      "value": "3XL"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120611344429"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/66702864285741",
+    "title": "Charcoal / S",
+    "position": 12,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Charcoal"
+     },
+     {
+      "name": "Size",
+      "value": "S"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120611803181"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/66702864318509",
+    "title": "Charcoal / M",
+    "position": 13,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Charcoal"
+     },
+     {
+      "name": "Size",
+      "value": "M"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120611803181"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/66702864351277",
+    "title": "Charcoal / L",
+    "position": 14,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Charcoal"
+     },
+     {
+      "name": "Size",
+      "value": "L"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120611803181"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/66702864384045",
+    "title": "Charcoal / XL",
+    "position": 15,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Charcoal"
+     },
+     {
+      "name": "Size",
+      "value": "XL"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120611803181"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/66702864416813",
+    "title": "Charcoal / 2XL",
+    "position": 16,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Charcoal"
+     },
+     {
+      "name": "Size",
+      "value": "2XL"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120611803181"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/66702864449581",
+    "title": "Charcoal / 3XL",
+    "position": 17,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Charcoal"
+     },
+     {
+      "name": "Size",
+      "value": "3XL"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120611803181"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939907727405",
+    "title": "Navy / S",
+    "position": 18,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Navy"
+     },
+     {
+      "name": "Size",
+      "value": "S"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120612524077"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939907924013",
+    "title": "Navy / M",
+    "position": 19,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Navy"
+     },
+     {
+      "name": "Size",
+      "value": "M"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120612524077"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908120621",
+    "title": "Navy / L",
+    "position": 20,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Navy"
+     },
+     {
+      "name": "Size",
+      "value": "L"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120612524077"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908317229",
+    "title": "Navy / XL",
+    "position": 21,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Navy"
+     },
+     {
+      "name": "Size",
+      "value": "XL"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120612524077"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908513837",
+    "title": "Navy / 2XL",
+    "position": 22,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Navy"
+     },
+     {
+      "name": "Size",
+      "value": "2XL"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120612524077"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908710445",
+    "title": "Navy / 3XL",
+    "position": 23,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Navy"
+     },
+     {
+      "name": "Size",
+      "value": "3XL"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120612524077"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939907825709",
+    "title": "Black / S",
+    "position": 24,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Black"
+     },
+     {
+      "name": "Size",
+      "value": "S"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120612982829"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908022317",
+    "title": "Black / M",
+    "position": 25,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Black"
+     },
+     {
+      "name": "Size",
+      "value": "M"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120612982829"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908218925",
+    "title": "Black / L",
+    "position": 26,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Black"
+     },
+     {
+      "name": "Size",
+      "value": "L"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120612982829"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908415533",
+    "title": "Black / XL",
+    "position": 27,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Black"
+     },
+     {
+      "name": "Size",
+      "value": "XL"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120612982829"
+      }
+     ]
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/44939908612141",
+    "title": "Black / 2XL",
+    "position": 28,
+    "price": "29.99",
+    "compareAtPrice": "42.85",
+    "selectedOptions": [
+     {
+      "name": "Color",
+      "value": "Black"
+     },
+     {
+      "name": "Size",
+      "value": "2XL"
+     }
+    ],
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/47120612982829"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
