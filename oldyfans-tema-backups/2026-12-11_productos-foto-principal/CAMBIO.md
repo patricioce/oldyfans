@@ -16,3 +16,15 @@ Aprobado por Patricio. Los JSON de esta carpeta son el estado ANTERIOR al cambio
 ## Cómo deshacer
 - Admin de Shopify → Productos → el producto → arrastrar las fotos y los valores de Color al orden anterior (tabla de arriba).
 - O por API: `productReorderMedia` y `productOptionsReorder` usando los ids y el orden de `raised-on-hose-water.json` / `hair-would-only-slow-me-down.json`.
+
+---
+
+# 2026-12-11 (después): borradas las variantes White de hair-would-only-slow-me-down
+
+Pedido de Patricio: la versión blanca no existe, se cargó por error.
+- Con `productVariantsBulkDelete` se borraron las 5 variantes White (S, M, L, XL, 2XL; no había White / 3XL). El producto pasó de 28 a 23 variantes y la opción Color quedó en Navy, Military Green, Charcoal, Black.
+- El backup completo de las variantes antes de borrarlas (ids, SKU, precios, peso, metafields) está en `hair-would-only-slow-me-down_variantes-completas_antes-de-borrar-white.json`.
+- Printify (producto 6a01cbea90dff148760486d1): ahí White ya no estaba habilitado (4 colores por talle), así que una republicación no debería volver a crearlo. En Printify no se tocó nada.
+- Verificado en oldyfans.store: la ficha ya no ofrece White y abre en Navy / S.
+
+Cómo deshacer: no hay "deshacer" automático. Habría que recrear las variantes White en Shopify con `productVariantsBulkCreate`, usando los datos del backup. Ojo: los ids y los SKU nuevos no van a coincidir con los de Printify.
